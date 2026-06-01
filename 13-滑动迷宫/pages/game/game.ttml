@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="hud">
+    <view class="hud-item">
+      <text class="hud-label">步数</text>
+      <text class="hud-value">{{moves}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">时间</text>
+      <text class="hud-value {{timeLeft <= 10 ? 'danger' : ''}}">{{timeLeft}}s</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">大小</text>
+      <text class="hud-value">{{size}}×{{size}}</text>
+    </view>
+  </view>
+
+  <view class="canvas-wrap"
+    bindtouchstart="onTouchStart"
+    bindtouchend="onTouchEnd"
+  >
+    <canvas
+      id="mazeCanvas"
+      type="2d"
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"
+    ></canvas>
+  </view>
+
+  <view class="hint" tt:if="{{!started}}">
+    <text class="hint-text">滑动开始游戏</text>
+  </view>
+</view>

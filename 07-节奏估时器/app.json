@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/timer/timer",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#1a1a3e",
+    "navigationBarTitleText": "节奏估时器",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#1a1a3e"
+  }
+}

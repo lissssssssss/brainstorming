@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="result-card">
+    <text class="rank-icon">{{rankIcon}}</text>
+    <text class="rank-title">{{rankTitle}}</text>
+    <text class="level-text">成功到达第 {{level}} 关</text>
+    <text class="sequence-text">记住了 {{level}} 个颜色序列</text>
+  </view>
+
+  <view class="stats-section">
+    <view class="stat-item">
+      <text class="stat-value">{{level}}</text>
+      <text class="stat-label">通过关卡</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{bestLevel}}</text>
+      <text class="stat-label">历史最佳</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{isNewRecord ? '是' : '否'}}</text>
+      <text class="stat-label">新纪录</text>
+    </view>
+  </view>
+
+  <view class="rank-desc">
+    <text class="desc-text">{{rankDesc}}</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn-retry" bindtap="retry">
+      <text class="btn-text">再来一次</text>
+    </view>
+    <view class="btn-home" bindtap="goHome">
+      <text class="btn-text-alt">返回首页</text>
+    </view>
+    <view class="btn-share" bindtap="shareResult">
+      <text class="btn-text-alt">分享成绩</text>
+    </view>
+  </view>
+</view>

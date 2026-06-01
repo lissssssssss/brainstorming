@@ -1,0 +1,42 @@
+<view class="container state-{{state}}" bindtap="onTap">
+  <!-- Idle State -->
+  <view class="content" tt:if="{{state === 'idle'}}">
+    <text class="round-info">第 {{currentRound}}/5 轮</text>
+    <text class="instruction">点击屏幕开始</text>
+    <text class="sub-instruction">等屏幕变绿后再点击</text>
+  </view>
+
+  <!-- Waiting State (Red) -->
+  <view class="content" tt:if="{{state === 'waiting'}}">
+    <text class="waiting-text">等待变绿...</text>
+    <text class="waiting-hint">不要提前点击！</text>
+  </view>
+
+  <!-- Ready State (Green) -->
+  <view class="content" tt:if="{{state === 'ready'}}">
+    <text class="ready-text">点击！</text>
+  </view>
+
+  <!-- Too Early State -->
+  <view class="content" tt:if="{{state === 'tooEarly'}}">
+    <text class="early-text">太早了！</text>
+    <text class="early-hint">请等到屏幕变绿再点击</text>
+    <text class="early-retry">点击屏幕重试本轮</text>
+  </view>
+
+  <!-- Round Result State -->
+  <view class="content" tt:if="{{state === 'result'}}">
+    <text class="result-time">{{lastTime}}ms</text>
+    <text class="result-hint">第{{currentRound - 1}}轮完成</text>
+    <text class="result-next" tt:if="{{currentRound <= 5}}">点击继续下一轮</text>
+  </view>
+
+  <!-- Progress Bar -->
+  <view class="progress-section" tt:if="{{state !== 'waiting' && state !== 'ready'}}">
+    <view class="progress-dots">
+      <view class="dot {{index < roundResults.length ? 'completed' : ''}}" tt:for="{{rounds}}" tt:key="index">
+        <text class="dot-text" tt:if="{{index < roundResults.length}}">{{roundResults[index]}}ms</text>
+      </view>
+    </view>
+  </view>
+</view>

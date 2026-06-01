@@ -1,0 +1,58 @@
+<view class="game-container">
+  <!-- Header -->
+  <view class="header">
+    <view class="lives">
+      <text class="heart" tt:for="{{lives}}" tt:key="*this">♥</text>
+      <text class="heart-empty" tt:for="{{emptyLives}}" tt:key="*this">♡</text>
+    </view>
+    <view class="level-info">
+      <text class="level-text">第 {{level}} 关</text>
+    </view>
+    <view class="score-display">
+      <text class="score-text">{{score}}</text>
+    </view>
+  </view>
+
+  <!-- Timer -->
+  <view class="timer-bar">
+    <view class="timer-fill {{timerWarning ? 'warning' : ''}}" style="width: {{timerPercent}}%"></view>
+  </view>
+
+  <!-- Hint -->
+  <view class="hint-bar">
+    <text class="hint-text">找出两幅图的不同之处 ({{diffTypeHint}})</text>
+  </view>
+
+  <!-- Canvas Area -->
+  <view class="canvas-area">
+    <view class="canvas-wrapper">
+      <text class="canvas-label">图A</text>
+      <canvas
+        canvas-id="canvasOriginal"
+        class="game-canvas"
+        bindtouchstart="onCanvasTapOriginal"
+      ></canvas>
+    </view>
+    <view class="canvas-wrapper">
+      <text class="canvas-label">图B</text>
+      <canvas
+        canvas-id="canvasModified"
+        class="game-canvas"
+        bindtouchstart="onCanvasTapModified"
+      ></canvas>
+    </view>
+  </view>
+
+  <!-- Wrong marks display -->
+  <view class="wrong-count" tt:if="{{wrongTaps > 0}}">
+    <text class="wrong-text">错误: {{wrongTaps}}/3</text>
+  </view>
+
+  <!-- Level Complete Overlay -->
+  <view class="overlay" tt:if="{{showLevelComplete}}">
+    <view class="level-complete-card">
+      <text class="complete-text">找到了!</text>
+      <text class="bonus-text">+{{levelScore}}分</text>
+    </view>
+  </view>
+</view>

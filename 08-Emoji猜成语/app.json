@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#2d1b69",
+    "navigationBarTitleText": "Emoji猜成语",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#2d1b69"
+  }
+}

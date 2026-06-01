@@ -1,0 +1,275 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.round-info {
+  margin-bottom: 40rpx;
+}
+
+.round-text {
+  font-size: 30rpx;
+  color: #aaaacc;
+}
+
+/* Waiting State */
+.state-waiting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.target-label {
+  font-size: 28rpx;
+  color: #888899;
+  margin-bottom: 12rpx;
+}
+
+.target-time {
+  font-size: 80rpx;
+  font-weight: bold;
+  color: #00b894;
+  margin-bottom: 40rpx;
+}
+
+.instruction {
+  font-size: 26rpx;
+  color: #ccccdd;
+  line-height: 44rpx;
+  text-align: center;
+  display: block;
+}
+
+.btn-action {
+  width: 80%;
+  height: 96rpx;
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  border-radius: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60rpx;
+}
+
+.btn-action-text {
+  font-size: 34rpx;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Counting State */
+.state-counting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.counting-circle {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  background: rgba(0, 184, 148, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40rpx;
+  position: relative;
+}
+
+.pulse-ring {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 4rpx solid rgba(0, 184, 148, 0.5);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+.counting-icon {
+  font-size: 80rpx;
+}
+
+.counting-hint {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.counting-target {
+  font-size: 28rpx;
+  color: #00b894;
+  margin-bottom: 16rpx;
+}
+
+.counting-instruction {
+  font-size: 26rpx;
+  color: #888899;
+  margin-bottom: 60rpx;
+}
+
+.btn-stop {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12rpx 40rpx rgba(231, 76, 60, 0.5);
+}
+
+.btn-stop-text {
+  font-size: 40rpx;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Round Result State */
+.state-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.result-label {
+  font-size: 28rpx;
+  color: #888899;
+  margin-bottom: 8rpx;
+}
+
+.result-time {
+  font-size: 60rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.result-target {
+  font-size: 28rpx;
+  color: #aaaacc;
+  margin-bottom: 16rpx;
+}
+
+.result-error {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 8rpx;
+}
+
+.result-error.good {
+  color: #2ecc71;
+}
+
+.result-error.ok {
+  color: #f1c40f;
+}
+
+.result-error.bad {
+  color: #e74c3c;
+}
+
+.result-direction {
+  font-size: 26rpx;
+  color: #aaaacc;
+  margin-bottom: 30rpx;
+}
+
+.history-section {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16rpx;
+  padding: 20rpx;
+  box-sizing: border-box;
+  margin-bottom: 30rpx;
+}
+
+.history-title {
+  font-size: 26rpx;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 12rpx;
+  display: block;
+  text-align: center;
+}
+
+.history-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10rpx 0;
+  border-bottom: 1rpx solid rgba(255, 255, 255, 0.05);
+}
+
+.history-round {
+  font-size: 24rpx;
+  color: #aaaacc;
+  width: 100rpx;
+}
+
+.history-target {
+  font-size: 24rpx;
+  color: #888899;
+  width: 140rpx;
+}
+
+.history-est {
+  font-size: 24rpx;
+  color: #ffffff;
+  width: 140rpx;
+}
+
+.history-err {
+  font-size: 24rpx;
+  font-weight: bold;
+  width: 140rpx;
+  text-align: right;
+}
+
+.history-err.good {
+  color: #2ecc71;
+}
+
+.history-err.ok {
+  color: #f1c40f;
+}
+
+.history-err.bad {
+  color: #e74c3c;
+}
+
+.btn-next {
+  width: 80%;
+  height: 92rpx;
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  border-radius: 46rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20rpx;
+}
+
+.btn-next-text {
+  font-size: 32rpx;
+  color: #ffffff;
+  font-weight: bold;
+}

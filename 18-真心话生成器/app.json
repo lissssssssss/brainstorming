@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/wheel/wheel",
+    "pages/question/question"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#E63946",
+    "navigationBarTitleText": "真心话大冒险",
+    "navigationBarTextStyle": "white"
+  }
+}

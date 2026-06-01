@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="header">
+    <text class="title">涂色不出界</text>
+    <text class="subtitle">选择一个图形，在线条内涂色吧！</text>
+  </view>
+
+  <view class="shape-grid">
+    <view
+      class="shape-card"
+      tt:for="{{shapeList}}"
+      tt:key="id"
+      bindtap="onSelectShape"
+      data-id="{{item.id}}"
+    >
+      <text class="shape-icon">{{item.icon}}</text>
+      <text class="shape-name">{{item.name}}</text>
+      <view class="difficulty-badge difficulty-{{item.difficulty}}">
+        <text class="difficulty-text" tt:if="{{item.difficulty === 'easy'}}">简单</text>
+        <text class="difficulty-text" tt:if="{{item.difficulty === 'medium'}}">中等</text>
+        <text class="difficulty-text" tt:if="{{item.difficulty === 'hard'}}">困难</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="rules">
+    <text class="rules-title">游戏规则</text>
+    <text class="rule-item">- 在图形内部涂色，尽量填满</text>
+    <text class="rule-item">- 涂到外面算出界，3次出界游戏结束</text>
+    <text class="rule-item">- 覆盖率越高，分数越高</text>
+  </view>
+</view>

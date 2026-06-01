@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-icon">{{won ? '🏆' : '💔'}}</text>
+    <text class="result-title">{{won ? '关卡通过!' : '游戏结束'}}</text>
+    <text class="new-record" tt:if="{{isHighScore}}">新纪录!</text>
+  </view>
+
+  <view class="stats">
+    <view class="stat-row">
+      <text class="stat-label">得分</text>
+      <text class="stat-value">{{score}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">关卡</text>
+      <text class="stat-value">第{{level}}关</text>
+    </view>
+  </view>
+
+  <view class="buttons">
+    <view class="btn btn-primary" bindtap="nextLevel" tt:if="{{won}}">
+      <text class="btn-text">下一关</text>
+    </view>
+    <view class="btn btn-primary" bindtap="retry" tt:else>
+      <text class="btn-text">重新挑战</text>
+    </view>
+    <view class="btn btn-secondary" bindtap="backHome">
+      <text class="btn-text">返回首页</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="trophy-section">
+    <text class="trophy-icon">&#x1F3C6;</text>
+    <text class="level-reached">闯到第 {{level}} 关</text>
+  </view>
+
+  <view class="score-section">
+    <text class="score-value">{{score}}</text>
+    <text class="score-label">总得分</text>
+  </view>
+
+  <view class="evaluation-section">
+    <text class="eval-title">色觉评价</text>
+    <text class="eval-content">{{evaluation}}</text>
+  </view>
+
+  <view class="detail-section">
+    <view class="detail-item">
+      <text class="detail-label">通过关卡</text>
+      <text class="detail-value">{{level}}关</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">历史最高</text>
+      <text class="detail-value">第{{highestLevel}}关</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">色差识别</text>
+      <text class="detail-value">{{minDiff}}</text>
+    </view>
+  </view>
+
+  <view class="btn-section">
+    <view class="retry-btn" bindtap="retry">
+      <text class="retry-text">再挑战一次</text>
+    </view>
+    <view class="home-btn" bindtap="goHome">
+      <text class="home-text">返回首页</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,52 @@
+<view class="container">
+  <!-- Header -->
+  <view class="header">
+    <view class="level-info">
+      <text class="level-text">第{{level}}关</text>
+    </view>
+    <view class="timer-section">
+      <view class="timer-bar-bg">
+        <view class="timer-bar-fill" style="width: {{timerPercent}}%"></view>
+      </view>
+      <text class="timer-text">{{timeLeftStr}}s</text>
+    </view>
+    <view class="score-info">
+      <text class="score-text">{{score}}分</text>
+    </view>
+  </view>
+
+  <!-- Game Grid -->
+  <view class="grid-container">
+    <view class="grid">
+      <view
+        class="cell"
+        tt:for="{{cells}}"
+        tt:key="index"
+        style="width: {{cellWidth}}%; height: {{cellWidth}}%"
+        data-index="{{index}}"
+        bindtap="onCellTap"
+      >
+        <text class="cell-char" style="font-size: {{fontSize}}rpx">{{item.char}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Comparison popup -->
+  <view class="comparison-overlay" tt:if="{{showComparison}}">
+    <view class="comparison-card">
+      <text class="comparison-title">{{comparisonTitle}}</text>
+      <view class="comparison-chars">
+        <view class="comp-item">
+          <text class="comp-char">{{baseChar}}</text>
+          <text class="comp-label">普通字</text>
+        </view>
+        <text class="comp-vs">VS</text>
+        <view class="comp-item">
+          <text class="comp-char highlight">{{diffChar}}</text>
+          <text class="comp-label">不同字</text>
+        </view>
+      </view>
+      <text class="comparison-hint">{{comparisonHint}}</text>
+    </view>
+  </view>
+</view>

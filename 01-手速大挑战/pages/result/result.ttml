@@ -1,0 +1,62 @@
+<view class="container">
+  <view class="rank-badge rank-{{rankClass}}">
+    <text class="rank-name">{{rank}}</text>
+  </view>
+
+  <view class="score-section">
+    <text class="score-value">{{score}}</text>
+    <text class="score-unit">次/10秒</text>
+  </view>
+
+  <view class="detail-section">
+    <view class="detail-item">
+      <text class="detail-label">击败玩家</text>
+      <text class="detail-value">{{percentile}}%</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">平均速度</text>
+      <text class="detail-value">{{avgSpeed}}次/秒</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">历史最佳</text>
+      <text class="detail-value">{{bestScore}}次</text>
+    </view>
+  </view>
+
+  <view class="rank-list">
+    <text class="rank-list-title">段位说明</text>
+    <view class="rank-row {{score >= 111 ? 'active' : ''}}">
+      <text class="rank-label">神 (111+)</text>
+      <view class="rank-bar" style="width: 100%"></view>
+    </view>
+    <view class="rank-row {{score >= 91 && score <= 110 ? 'active' : ''}}">
+      <text class="rank-label">王者 (91-110)</text>
+      <view class="rank-bar" style="width: 83%"></view>
+    </view>
+    <view class="rank-row {{score >= 71 && score <= 90 ? 'active' : ''}}">
+      <text class="rank-label">钻石 (71-90)</text>
+      <view class="rank-bar" style="width: 66%"></view>
+    </view>
+    <view class="rank-row {{score >= 51 && score <= 70 ? 'active' : ''}}">
+      <text class="rank-label">黄金 (51-70)</text>
+      <view class="rank-bar" style="width: 50%"></view>
+    </view>
+    <view class="rank-row {{score >= 31 && score <= 50 ? 'active' : ''}}">
+      <text class="rank-label">白银 (31-50)</text>
+      <view class="rank-bar" style="width: 33%"></view>
+    </view>
+    <view class="rank-row {{score <= 30 ? 'active' : ''}}">
+      <text class="rank-label">青铜 (0-30)</text>
+      <view class="rank-bar" style="width: 16%"></view>
+    </view>
+  </view>
+
+  <view class="btn-section">
+    <view class="retry-btn" bindtap="retry">
+      <text class="retry-text">再来一次</text>
+    </view>
+    <view class="home-btn" bindtap="goHome">
+      <text class="home-text">返回首页</text>
+    </view>
+  </view>
+</view>

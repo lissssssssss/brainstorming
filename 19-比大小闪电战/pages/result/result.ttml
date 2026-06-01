@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="result-card">
+    <text class="game-over">游戏结束</text>
+    <text class="reason">{{reasonText}}</text>
+
+    <view class="score-section">
+      <text class="score-label">本次成绩</text>
+      <text class="score-value">{{score}}</text>
+      <text class="score-unit">轮</text>
+    </view>
+
+    <view class="record-badge" tt:if="{{isNewRecord}}">
+      <text class="record-text">🎉 新纪录！</text>
+    </view>
+
+    <view class="high-score-row">
+      <text class="hs-label">历史最高:</text>
+      <text class="hs-value">{{highScore}} 轮</text>
+    </view>
+  </view>
+
+  <view class="actions">
+    <view class="action-btn retry-btn" bindtap="onRetry">
+      <text class="btn-text">再来一次</text>
+    </view>
+    <view class="action-btn home-btn" bindtap="onBackHome">
+      <text class="btn-text">返回首页</text>
+    </view>
+  </view>
+</view>

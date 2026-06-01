@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="hud">
+    <view class="hud-item">
+      <text class="hud-label">得分</text>
+      <text class="hud-value score">{{score}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">时间</text>
+      <text class="hud-value {{timeLeft <= 10 ? 'danger' : ''}}">{{timeLeft}}s</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">连击</text>
+      <text class="hud-value combo">{{combo > 0 ? combo : '-'}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">倍率</text>
+      <text class="hud-value multiplier">x{{multiplier}}</text>
+    </view>
+  </view>
+
+  <view class="message-area" tt:if="{{message}}">
+    <text class="message-text">{{message}}</text>
+  </view>
+
+  <view class="canvas-wrap"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  >
+    <canvas
+      id="gameCanvas"
+      type="2d"
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"
+    ></canvas>
+  </view>
+</view>

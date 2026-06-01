@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#0f0f23",
+    "navigationBarTitleText": "数字心算王",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0f0f23"
+  }
+}

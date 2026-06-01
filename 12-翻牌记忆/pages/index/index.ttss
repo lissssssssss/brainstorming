@@ -1,0 +1,144 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+
+.title-section {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.title {
+  font-size: 64rpx;
+  font-weight: bold;
+  color: #a855f7;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #a0a0b0;
+  display: block;
+}
+
+.card-icon {
+  display: flex;
+  flex-direction: row;
+  gap: 20rpx;
+  margin-bottom: 40rpx;
+}
+
+.mini-card {
+  width: 80rpx;
+  height: 100rpx;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  color: #ffffff;
+}
+
+.mini-card.flipped {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.description {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.desc-text {
+  display: block;
+  font-size: 28rpx;
+  color: #c0c0d0;
+  line-height: 46rpx;
+}
+
+.difficulty-section {
+  width: 100%;
+  margin-bottom: 30rpx;
+}
+
+.diff-title {
+  font-size: 28rpx;
+  color: #ffffff;
+  display: block;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.diff-options {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16rpx;
+}
+
+.diff-btn {
+  width: 150rpx;
+  padding: 20rpx 0;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2rpx solid rgba(255, 255, 255, 0.2);
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.diff-btn.active {
+  background: rgba(168, 85, 247, 0.2);
+  border-color: #a855f7;
+}
+
+.diff-grid {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  display: block;
+}
+
+.diff-desc {
+  font-size: 20rpx;
+  color: #a0a0b0;
+  display: block;
+  margin-top: 6rpx;
+}
+
+.record {
+  margin-bottom: 30rpx;
+}
+
+.record-text {
+  font-size: 24rpx;
+  color: #a855f7;
+}
+
+.btn-group {
+  margin-top: 10rpx;
+}
+
+.btn {
+  width: 400rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn text {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+}

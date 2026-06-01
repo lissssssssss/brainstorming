@@ -1,0 +1,54 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30rpx;
+  min-height: 100vh;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-bottom: 30rpx;
+  padding: 20rpx;
+  background: #16213e;
+  border-radius: 16rpx;
+}
+
+.hud-item {
+  text-align: center;
+}
+
+.hud-label {
+  font-size: 22rpx;
+  color: #888;
+  display: block;
+}
+
+.hud-value {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #00d4ff;
+  display: block;
+}
+
+.hud-value.danger {
+  color: #ff4444;
+}
+
+.canvas-wrap {
+  border: 4rpx solid #00d4ff;
+  border-radius: 12rpx;
+  overflow: hidden;
+  background: #0f0f23;
+}
+
+.hint {
+  margin-top: 40rpx;
+}
+
+.hint-text {
+  font-size: 28rpx;
+  color: #888;
+}

@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "backgroundColorTop": "#1a0a2e",
+    "backgroundColorBottom": "#0f1923",
+    "navigationBarTitleText": "翻牌记忆",
+    "navigationBarBackgroundColor": "#1a0a2e",
+    "navigationBarTextStyle": "white"
+  }
+}

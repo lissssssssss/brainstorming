@@ -1,0 +1,131 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+
+.title-section {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.title {
+  font-size: 64rpx;
+  font-weight: bold;
+  color: #ff6bdf;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #a0a0b0;
+  display: block;
+}
+
+.dance-icon {
+  margin-bottom: 40rpx;
+}
+
+.arrow-anim {
+  font-size: 56rpx;
+  color: #48dbfb;
+  letter-spacing: 10rpx;
+}
+
+.description {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.desc-text {
+  display: block;
+  font-size: 28rpx;
+  color: #c0c0d0;
+  line-height: 46rpx;
+}
+
+.bpm-section {
+  width: 100%;
+  margin-bottom: 40rpx;
+}
+
+.bpm-title {
+  font-size: 28rpx;
+  color: #ffffff;
+  display: block;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.bpm-options {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16rpx;
+}
+
+.bpm-btn {
+  width: 120rpx;
+  padding: 16rpx 0;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2rpx solid rgba(255, 255, 255, 0.2);
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.bpm-btn.active {
+  background: rgba(255, 107, 223, 0.2);
+  border-color: #ff6bdf;
+}
+
+.bpm-value {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  display: block;
+}
+
+.bpm-label {
+  font-size: 20rpx;
+  color: #a0a0b0;
+  display: block;
+  margin-top: 4rpx;
+}
+
+.stats {
+  margin-bottom: 30rpx;
+}
+
+.stat-text {
+  font-size: 24rpx;
+  color: #a0e0a0;
+}
+
+.btn-group {
+  margin-top: 20rpx;
+}
+
+.btn {
+  width: 400rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn text {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ff6bdf, #a855f7);
+}

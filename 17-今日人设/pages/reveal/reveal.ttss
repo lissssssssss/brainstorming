@@ -1,0 +1,66 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 40rpx;
+}
+
+.reveal-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.5s ease;
+}
+
+.reveal-box.fade-in {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.loading-icon {
+  margin-bottom: 60rpx;
+}
+
+.spinner {
+  width: 80rpx;
+  height: 80rpx;
+  border: 6rpx solid rgba(255, 255, 255, 0.2);
+  border-top-color: #6B4CE6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 60rpx;
+}
+
+.step-text {
+  font-size: 30rpx;
+  color: rgba(255, 255, 255, 0.3);
+  transition: all 0.5s ease;
+  transform: translateY(10rpx);
+}
+
+.step-text.visible {
+  color: #ffffff;
+  transform: translateY(0);
+}
+
+.nickname-display {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 40rpx;
+}

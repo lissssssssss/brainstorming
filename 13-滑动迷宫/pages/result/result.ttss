@@ -1,0 +1,95 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 40rpx;
+  min-height: 100vh;
+}
+
+.result-card {
+  text-align: center;
+  margin-bottom: 50rpx;
+}
+
+.result-icon {
+  font-size: 100rpx;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.result-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #fff;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.rating {
+  font-size: 32rpx;
+  color: #00d4ff;
+  display: block;
+}
+
+.stats {
+  width: 100%;
+  background: #16213e;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 50rpx;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #2a2a4e;
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-size: 28rpx;
+  color: #888;
+}
+
+.stat-value {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #fff;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  width: 100%;
+  align-items: center;
+}
+
+.btn {
+  width: 400rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #00d4ff, #0080ff);
+}
+
+.btn-secondary {
+  background: #333;
+  border: 2rpx solid #555;
+}
+
+.btn-text {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #fff;
+}

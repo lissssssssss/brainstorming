@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#FF6B00",
+    "navigationBarTitleText": "比大小闪电战",
+    "navigationBarTextStyle": "white"
+  }
+}

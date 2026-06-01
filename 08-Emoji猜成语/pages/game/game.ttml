@@ -1,0 +1,57 @@
+<view class="container">
+  <view class="top-bar">
+    <view class="score-section">
+      <text class="score-label">得分</text>
+      <text class="score-value">{{score}}</text>
+    </view>
+    <view class="hints-section">
+      <text class="hints-icon">💡</text>
+      <text class="hints-value">{{hintsLeft}}</text>
+    </view>
+    <view class="progress-section">
+      <text class="progress-text">第 {{currentIndex + 1}} 题</text>
+    </view>
+  </view>
+
+  <view class="emoji-card">
+    <text class="emoji-display">{{currentEmoji}}</text>
+  </view>
+
+  <view class="hint-display" tt:if="{{hintText}}">
+    <text class="hint-label">提示:</text>
+    <text class="hint-content">{{hintText}}</text>
+  </view>
+
+  <view class="options-section">
+    <view
+      class="option-item {{selectedIndex === index ? (isCorrect ? 'correct' : 'wrong') : ''}} {{eliminatedOptions[index] ? 'eliminated' : ''}}"
+      tt:for="{{options}}"
+      tt:key="index"
+      bindtap="selectOption"
+      data-index="{{index}}"
+    >
+      <text class="option-text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="hint-buttons" tt:if="{{hintsLeft > 0 && !answered}}">
+    <view class="hint-btn" bindtap="useHint" data-type="eliminate">
+      <text class="hint-btn-icon">❌</text>
+      <text class="hint-btn-text">排除一个</text>
+    </view>
+    <view class="hint-btn" bindtap="useHint" data-type="meaning">
+      <text class="hint-btn-icon">📖</text>
+      <text class="hint-btn-text">释义提示</text>
+    </view>
+    <view class="hint-btn" bindtap="useHint" data-type="firstchar">
+      <text class="hint-btn-icon">🔤</text>
+      <text class="hint-btn-text">首字提示</text>
+    </view>
+  </view>
+
+  <view class="explanation-section" tt:if="{{showExplanation}}">
+    <text class="explanation-title">{{isCorrect ? '回答正确!' : '很遗憾,答错了'}}</text>
+    <text class="explanation-answer">正确答案: {{correctAnswer}}</text>
+    <text class="explanation-text">{{explanation}}</text>
+  </view>
+</view>

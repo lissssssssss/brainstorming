@@ -1,0 +1,42 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">翻牌记忆</text>
+    <text class="subtitle">Memory Card Flip</text>
+  </view>
+
+  <view class="card-icon">
+    <view class="mini-card">?</view>
+    <view class="mini-card flipped">♠</view>
+  </view>
+
+  <view class="description">
+    <text class="desc-text">翻开两张牌，找到匹配的对子</text>
+    <text class="desc-text">用最少步数完成！</text>
+  </view>
+
+  <view class="difficulty-section">
+    <text class="diff-title">选择难度</text>
+    <view class="diff-options">
+      <view
+        tt:for="{{difficulties}}"
+        tt:key="id"
+        class="diff-btn {{selectedDiff === item.id ? 'active' : ''}}"
+        bindtap="selectDifficulty"
+        data-id="{{item.id}}"
+      >
+        <text class="diff-grid">{{item.label}}</text>
+        <text class="diff-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="record" tt:if="{{currentRecord}}">
+    <text class="record-text">最佳: {{currentRecord.bestSteps}}步 / {{currentRecord.bestTime}}s</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn btn-primary" bindtap="startGame">
+      <text>开始游戏</text>
+    </view>
+  </view>
+</view>

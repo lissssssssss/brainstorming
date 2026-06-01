@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="header">
+    <text class="title">比大小闪电战</text>
+    <text class="subtitle">点击更大的那个！越来越快！</text>
+  </view>
+
+  <view class="rules">
+    <view class="rule-item">
+      <text class="rule-icon">⚡</text>
+      <text class="rule-text">每轮时间递减，最快800ms</text>
+    </view>
+    <view class="rule-item">
+      <text class="rule-icon">🎯</text>
+      <text class="rule-text">选错即游戏结束</text>
+    </view>
+    <view class="rule-item">
+      <text class="rule-icon">🔄</text>
+      <text class="rule-text">模式递进：数字→点→算式→分数→负数→中文</text>
+    </view>
+    <view class="rule-item">
+      <text class="rule-icon">👀</text>
+      <text class="rule-text">小心视觉陷阱！</text>
+    </view>
+  </view>
+
+  <view class="high-score" tt:if="{{highScore > 0}}">
+    <text class="score-label">最高纪录</text>
+    <text class="score-value">{{highScore}} 轮</text>
+  </view>
+
+  <view class="start-btn" bindtap="onStartGame">
+    <text class="start-text">开始挑战</text>
+  </view>
+</view>

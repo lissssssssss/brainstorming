@@ -1,0 +1,32 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-icon">🎯</text>
+    <text class="result-title">游戏结束</text>
+    <text class="rating">{{rating}}</text>
+    <text class="new-record" tt:if="{{isHighScore}}">新纪录!</text>
+  </view>
+
+  <view class="stats">
+    <view class="stat-row">
+      <text class="stat-label">总得分</text>
+      <text class="stat-value highlight">{{score}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">套中数量</text>
+      <text class="stat-value">{{caught}} / {{total}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">命中率</text>
+      <text class="stat-value">{{hitRate}}%</text>
+    </view>
+  </view>
+
+  <view class="buttons">
+    <view class="btn btn-primary" bindtap="retry">
+      <text class="btn-text">再来一局</text>
+    </view>
+    <view class="btn btn-secondary" bindtap="backHome">
+      <text class="btn-text">返回首页</text>
+    </view>
+  </view>
+</view>

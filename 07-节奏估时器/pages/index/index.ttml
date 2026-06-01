@@ -1,0 +1,66 @@
+<view class="container">
+  <view class="hero-section">
+    <view class="game-icon">⏱</view>
+    <text class="title">节奏估时器</text>
+    <text class="subtitle">你的内心时钟准吗?</text>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">游戏规则</text>
+    <text class="rule-item">1. 选择一个目标时间</text>
+    <text class="rule-item">2. 点击开始后,心中默数时间</text>
+    <text class="rule-item">3. 觉得时间到了就点击停止</text>
+    <text class="rule-item">4. 共5轮,看你的平均误差</text>
+    <text class="rule-item">5. 计时期间不会显示任何时间参考</text>
+  </view>
+
+  <view class="mode-section">
+    <text class="section-title">选择模式</text>
+    <view class="mode-grid">
+      <view class="mode-card {{selectedMode === '3' ? 'active' : ''}}" bindtap="selectMode" data-mode="3">
+        <text class="mode-time">3秒</text>
+        <text class="mode-desc">入门</text>
+      </view>
+      <view class="mode-card {{selectedMode === '5' ? 'active' : ''}}" bindtap="selectMode" data-mode="5">
+        <text class="mode-time">5秒</text>
+        <text class="mode-desc">标准</text>
+      </view>
+      <view class="mode-card {{selectedMode === '10' ? 'active' : ''}}" bindtap="selectMode" data-mode="10">
+        <text class="mode-time">10秒</text>
+        <text class="mode-desc">困难</text>
+      </view>
+      <view class="mode-card {{selectedMode === 'random' ? 'active' : ''}}" bindtap="selectMode" data-mode="random">
+        <text class="mode-time">随机</text>
+        <text class="mode-desc">挑战</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="rating-section">
+    <text class="rating-title">评级标准</text>
+    <view class="rating-item">
+      <text class="rating-icon">⚛️</text>
+      <text class="rating-text">原子钟 (误差 &lt; 0.1秒)</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-icon">🎵</text>
+      <text class="rating-text">节拍器 (0.1 - 0.3秒)</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-icon">🧑</text>
+      <text class="rating-text">正常人 (0.3 - 0.5秒)</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-icon">😵</text>
+      <text class="rating-text">时间迷糊 (0.5 - 1秒)</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-icon">🌀</text>
+      <text class="rating-text">时空扭曲 (&gt; 1秒)</text>
+    </view>
+  </view>
+
+  <view class="btn-start" bindtap="startGame">
+    <text class="btn-text">开始挑战</text>
+  </view>
+</view>

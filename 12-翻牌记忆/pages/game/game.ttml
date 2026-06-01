@@ -1,0 +1,55 @@
+<view class="game-container">
+  <!-- Header -->
+  <view class="header">
+    <view class="header-item">
+      <text class="header-label">步数</text>
+      <text class="header-value">{{steps}}</text>
+    </view>
+    <view class="header-item">
+      <text class="header-label">时间</text>
+      <text class="header-value">{{timeDisplay}}</text>
+    </view>
+    <view class="header-item">
+      <text class="header-label">配对</text>
+      <text class="header-value">{{matchedPairs}}/{{totalPairs}}</text>
+    </view>
+  </view>
+
+  <!-- Card Grid -->
+  <view class="card-grid">
+    <view
+      tt:for="{{cards}}"
+      tt:key="id"
+      class="card-cell"
+      style="width: {{cardWidth}};"
+    >
+      <view
+        class="card {{item.flipped || item.matched ? 'flipped' : ''}} {{item.matched ? 'matched' : ''}}"
+        bindtap="onCardTap"
+        data-index="{{item.index}}"
+      >
+        <view class="card-inner">
+          <view class="card-front">
+            <text class="card-back-text">?</text>
+          </view>
+          <view class="card-back">
+            <text class="card-emoji">{{item.emoji}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- Preview Overlay -->
+  <view class="overlay" tt:if="{{showPreview}}">
+    <view class="preview-text-box">
+      <text class="preview-text">记住卡片位置!</text>
+      <text class="preview-countdown">{{previewCountdown}}</text>
+    </view>
+  </view>
+
+  <!-- Match feedback -->
+  <view class="match-feedback {{matchFeedbackType}}" tt:if="{{showMatchFeedback}}">
+    <text class="match-feedback-text">{{matchFeedbackText}}</text>
+  </view>
+</view>

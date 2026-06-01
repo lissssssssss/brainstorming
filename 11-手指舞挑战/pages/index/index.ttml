@@ -1,0 +1,41 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">手指舞挑战</text>
+    <text class="subtitle">Finger Dance Challenge</text>
+  </view>
+
+  <view class="dance-icon">
+    <text class="arrow-anim">↑ ↓ ← →</text>
+  </view>
+
+  <view class="description">
+    <text class="desc-text">音符从上方落下</text>
+    <text class="desc-text">在判定线处精准点击获得高分！</text>
+  </view>
+
+  <view class="bpm-section">
+    <text class="bpm-title">选择 BPM</text>
+    <view class="bpm-options">
+      <view
+        tt:for="{{bpmOptions}}"
+        tt:key="value"
+        class="bpm-btn {{selectedBPM === item.value ? 'active' : ''}}"
+        bindtap="selectBPM"
+        data-bpm="{{item.value}}"
+      >
+        <text class="bpm-value">{{item.value}}</text>
+        <text class="bpm-label">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="stats" tt:if="{{highScore > 0}}">
+    <text class="stat-text">最高分: {{highScore}} | 最佳连击: {{bestCombo}}</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn btn-primary" bindtap="startGame">
+      <text>开始挑战</text>
+    </view>
+  </view>
+</view>

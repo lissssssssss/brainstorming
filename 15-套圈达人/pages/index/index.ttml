@@ -1,0 +1,24 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">套圈达人</text>
+    <text class="subtitle">精准投掷，套中奖品</text>
+    <text class="desc">滑动手指向上投掷圆环</text>
+  </view>
+
+  <view class="rules">
+    <text class="rule-title">游戏规则</text>
+    <text class="rule-item">每局10个圈</text>
+    <text class="rule-item">上滑投掷圆环</text>
+    <text class="rule-item">滑动距离=力度</text>
+    <text class="rule-item">滑动角度=方向</text>
+    <text class="rule-item">套中物品得分</text>
+  </view>
+
+  <view class="high-score" tt:if="{{highScore > 0}}">
+    <text class="hs-text">最高分: {{highScore}}</text>
+  </view>
+
+  <view class="start-btn" bindtap="startGame">
+    <text class="start-text">开始游戏</text>
+  </view>
+</view>

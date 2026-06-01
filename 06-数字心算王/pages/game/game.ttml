@@ -1,0 +1,45 @@
+<view class="container">
+  <view class="top-bar">
+    <view class="timer-section {{timeLeft <= 10 ? 'danger' : ''}}">
+      <text class="timer-icon">⏱</text>
+      <text class="timer-value">{{timeLeft}}s</text>
+    </view>
+    <view class="score-section">
+      <text class="score-label">得分</text>
+      <text class="score-value">{{score}}</text>
+    </view>
+    <view class="combo-section" tt:if="{{combo > 1}}">
+      <text class="combo-text">{{combo}}x Combo!</text>
+    </view>
+  </view>
+
+  <view class="penalty-toast {{showPenalty ? 'show' : ''}}">
+    <text class="penalty-text">-3秒!</text>
+  </view>
+
+  <view class="question-section">
+    <text class="question-number">第 {{questionIndex}} 题</text>
+    <text class="question-text">{{questionText}}</text>
+  </view>
+
+  <view class="options-grid">
+    <view
+      class="option-btn {{selectedOption === index ? (isCorrectSelection ? 'correct' : 'wrong') : ''}}"
+      tt:for="{{options}}"
+      tt:key="index"
+      bindtap="selectOption"
+      data-index="{{index}}"
+      data-value="{{item}}"
+    >
+      <text class="option-text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="streak-bar">
+    <text class="streak-label">连对: {{streak}}</text>
+    <view class="streak-progress">
+      <view class="streak-fill" style="width: {{streakPercent}}%"></view>
+    </view>
+    <text class="streak-hint">{{streakHint}}</text>
+  </view>
+</view>

@@ -1,0 +1,55 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">反应力测试</text>
+    <text class="subtitle">测试你的反应速度有多快！</text>
+  </view>
+
+  <view class="info-card">
+    <view class="info-item">
+      <text class="info-icon">&#x26A1;</text>
+      <text class="info-text">屏幕变绿时立即点击</text>
+    </view>
+    <view class="info-item">
+      <text class="info-icon">&#x23F1;</text>
+      <text class="info-text">共5轮，取平均值</text>
+    </view>
+    <view class="info-item">
+      <text class="info-icon">&#x1F3C6;</text>
+      <text class="info-text">挑战更快的反应速度</text>
+    </view>
+  </view>
+
+  <view class="best-section" tt:if="{{bestTime > 0}}">
+    <text class="best-label">历史最佳</text>
+    <text class="best-value">{{bestTime}}ms</text>
+    <text class="best-rating">{{bestRating}}</text>
+  </view>
+
+  <view class="start-btn" bindtap="startTest">
+    <text class="start-text">开始测试</text>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">评级标准</text>
+    <view class="rating-item">
+      <text class="rating-name">闪电侠</text>
+      <text class="rating-range">&lt; 150ms</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-name">猎豹</text>
+      <text class="rating-range">150-200ms</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-name">普通人</text>
+      <text class="rating-range">200-250ms</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-name">慢半拍</text>
+      <text class="rating-range">250-350ms</text>
+    </view>
+    <view class="rating-item">
+      <text class="rating-name">树懒</text>
+      <text class="rating-range">&gt; 350ms</text>
+    </view>
+  </view>
+</view>

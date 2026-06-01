@@ -1,0 +1,157 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40rpx;
+}
+
+.card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 24rpx;
+  padding: 50rpx 40rpx;
+  backdrop-filter: blur(10px);
+  border: 2rpx solid rgba(255, 255, 255, 0.2);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+
+.emoji {
+  font-size: 96rpx;
+  margin-bottom: 16rpx;
+}
+
+.persona-name {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8rpx;
+}
+
+.category {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.card-body {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.description {
+  font-size: 30rpx;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.divider {
+  height: 2rpx;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 30rpx 0;
+}
+
+.info-section {
+  margin-bottom: 30rpx;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30rpx;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.info-label {
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 12rpx;
+}
+
+.color-dot {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  margin-bottom: 8rpx;
+  border: 3rpx solid rgba(255, 255, 255, 0.5);
+}
+
+.info-value {
+  font-size: 26rpx;
+  color: #ffffff;
+}
+
+.info-number {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.advice-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12rpx;
+  padding: 20rpx 24rpx;
+  text-align: center;
+}
+
+.advice-text {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-footer {
+  text-align: center;
+  margin-top: 30rpx;
+}
+
+.footer-text {
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.actions {
+  display: flex;
+  gap: 24rpx;
+  margin-top: 40rpx;
+  width: 100%;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 28rpx 0;
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.share-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+}
+
+.retry-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2rpx solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-text {
+  font-size: 28rpx;
+  color: #ffffff;
+}
+
+.share-canvas {
+  position: fixed;
+  left: -9999rpx;
+  top: -9999rpx;
+  width: 750rpx;
+  height: 1120rpx;
+}

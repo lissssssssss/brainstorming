@@ -1,0 +1,24 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">滑动迷宫</text>
+    <text class="subtitle">滑动手指，找到出口</text>
+  </view>
+
+  <view class="size-grid">
+    <view
+      class="size-card {{selectedSize === item.value ? 'selected' : ''}}"
+      tt:for="{{sizes}}"
+      tt:key="value"
+      data-size="{{item.value}}"
+      bindtap="selectSize"
+    >
+      <text class="size-label">{{item.label}}</text>
+      <text class="size-difficulty">{{item.difficulty}}</text>
+      <text class="size-time">限时 {{item.timeLimit}}s</text>
+    </view>
+  </view>
+
+  <view class="start-btn" bindtap="startGame">
+    <text class="start-text">开始挑战</text>
+  </view>
+</view>

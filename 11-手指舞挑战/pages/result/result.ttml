@@ -1,0 +1,56 @@
+<view class="container">
+  <view class="result-card">
+    <view class="grade-section">
+      <text class="grade-letter" style="color: {{gradeColor}}">{{grade}}</text>
+      <text class="grade-label">评级</text>
+    </view>
+
+    <view class="score-section">
+      <text class="score-value">{{score}}</text>
+      <text class="score-label">总分</text>
+    </view>
+
+    <view class="stats-row">
+      <view class="stat-item">
+        <text class="stat-num">{{maxCombo}}</text>
+        <text class="stat-label">最大连击</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{accuracy}}%</text>
+        <text class="stat-label">准确率</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{bpm}}</text>
+        <text class="stat-label">BPM</text>
+      </view>
+    </view>
+
+    <view class="judgment-breakdown">
+      <view class="judgment-row">
+        <text class="j-label" style="color: #ffd700">Perfect</text>
+        <text class="j-count">{{perfect}}</text>
+      </view>
+      <view class="judgment-row">
+        <text class="j-label" style="color: #2ed573">Great</text>
+        <text class="j-count">{{great}}</text>
+      </view>
+      <view class="judgment-row">
+        <text class="j-label" style="color: #48dbfb">Good</text>
+        <text class="j-count">{{good}}</text>
+      </view>
+      <view class="judgment-row">
+        <text class="j-label" style="color: #ff4757">Miss</text>
+        <text class="j-count">{{miss}}</text>
+      </view>
+    </view>
+
+    <view class="btn-group">
+      <view class="btn btn-primary" bindtap="playAgain">
+        <text>再来一次</text>
+      </view>
+      <view class="btn btn-secondary" bindtap="goHome">
+        <text>返回首页</text>
+      </view>
+    </view>
+  </view>
+</view>

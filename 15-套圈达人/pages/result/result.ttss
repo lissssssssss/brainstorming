@@ -1,0 +1,106 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 40rpx;
+  min-height: 100vh;
+}
+
+.result-card {
+  text-align: center;
+  margin-bottom: 50rpx;
+}
+
+.result-icon {
+  font-size: 100rpx;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.result-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #fff;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.rating {
+  font-size: 32rpx;
+  color: #7cfc00;
+  display: block;
+}
+
+.new-record {
+  font-size: 28rpx;
+  color: #ffd700;
+  display: block;
+  margin-top: 8rpx;
+}
+
+.stats {
+  width: 100%;
+  background: #2d5016;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 50rpx;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid rgba(255,255,255,0.1);
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-size: 28rpx;
+  color: #aed581;
+}
+
+.stat-value {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #fff;
+}
+
+.stat-value.highlight {
+  color: #ffd700;
+  font-size: 32rpx;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  width: 100%;
+  align-items: center;
+}
+
+.btn {
+  width: 400rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+}
+
+.btn-secondary {
+  background: #333;
+  border: 2rpx solid #555;
+}
+
+.btn-text {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #fff;
+}

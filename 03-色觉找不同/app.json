@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#6C5CE7",
+    "navigationBarTitleText": "色觉找不同",
+    "navigationBarTextStyle": "white"
+  }
+}

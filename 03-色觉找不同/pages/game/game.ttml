@@ -1,0 +1,36 @@
+<view class="container">
+  <!-- Header -->
+  <view class="header">
+    <view class="level-info">
+      <text class="level-text">第{{level}}关</text>
+    </view>
+    <view class="timer-section">
+      <view class="timer-bar-bg">
+        <view class="timer-bar-fill" style="width: {{timerPercent}}%"></view>
+      </view>
+      <text class="timer-text">{{timeLeftStr}}s</text>
+    </view>
+    <view class="score-info">
+      <text class="score-text">得分: {{score}}</text>
+    </view>
+  </view>
+
+  <!-- Game Grid -->
+  <view class="grid-container">
+    <view class="grid">
+      <view
+        class="cell"
+        tt:for="{{cells}}"
+        tt:key="index"
+        style="background-color: {{item.color}}; width: {{cellWidth}}%; height: {{cellWidth}}%"
+        data-index="{{index}}"
+        bindtap="onCellTap"
+      ></view>
+    </view>
+  </view>
+
+  <!-- Feedback -->
+  <view class="feedback" tt:if="{{showFeedback}}">
+    <text class="feedback-text {{feedbackType}}">{{feedbackText}}</text>
+  </view>
+</view>

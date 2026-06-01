@@ -1,0 +1,28 @@
+<view class="container {{phase}}">
+  <!-- Countdown Phase -->
+  <view class="countdown-section" tt:if="{{phase === 'countdown'}}">
+    <text class="countdown-text">{{countdown}}</text>
+    <text class="countdown-hint">准备好你的手指！</text>
+  </view>
+
+  <!-- Tapping Phase -->
+  <view class="tap-section" tt:if="{{phase === 'tapping'}}" bindtap="onTap">
+    <view class="timer-bar">
+      <view class="timer-fill" style="width: {{timerPercent}}%"></view>
+    </view>
+    <text class="timer-text">{{timeLeftStr}}s</text>
+    <view class="tap-area">
+      <text class="tap-count">{{tapCount}}</text>
+      <text class="tap-hint">疯狂点击！</text>
+    </view>
+    <view class="ripple-container">
+      <view class="ripple" tt:for="{{ripples}}" tt:key="id" style="left:{{item.x}}px;top:{{item.y}}px"></view>
+    </view>
+  </view>
+
+  <!-- Finished Phase -->
+  <view class="finished-section" tt:if="{{phase === 'finished'}}">
+    <text class="finished-text">时间到！</text>
+    <text class="finished-count">{{tapCount}} 次</text>
+  </view>
+</view>

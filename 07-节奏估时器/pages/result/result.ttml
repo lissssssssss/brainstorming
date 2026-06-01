@@ -1,0 +1,60 @@
+<view class="container">
+  <view class="result-card">
+    <text class="rating-icon">{{ratingIcon}}</text>
+    <text class="rating-title">{{ratingTitle}}</text>
+    <text class="avg-error">平均误差: {{avgError}} 秒</text>
+  </view>
+
+  <view class="stats-section">
+    <view class="stat-row">
+      <view class="stat-item">
+        <text class="stat-value">{{bestRound}}</text>
+        <text class="stat-label">最佳轮次误差</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-value">{{worstRound}}</text>
+        <text class="stat-label">最差轮次误差</text>
+      </view>
+    </view>
+    <view class="stat-row">
+      <view class="stat-item">
+        <text class="stat-value">{{totalRounds}}</text>
+        <text class="stat-label">总轮数</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-value">{{modeName}}</text>
+        <text class="stat-label">模式</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="detail-section">
+    <text class="detail-title">每轮详情</text>
+    <view class="detail-item" tt:for="{{results}}" tt:key="index">
+      <view class="detail-left">
+        <text class="detail-round">第{{index + 1}}轮</text>
+        <text class="detail-target">目标 {{item.target}}s</text>
+      </view>
+      <view class="detail-right">
+        <text class="detail-estimated">实际 {{item.estimated}}s</text>
+        <text class="detail-error {{item.errorClass}}">误差 {{item.error}}s</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="rating-desc">
+    <text class="desc-text">{{ratingDesc}}</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn-retry" bindtap="retry">
+      <text class="btn-text">再来一次</text>
+    </view>
+    <view class="btn-home" bindtap="goHome">
+      <text class="btn-text-alt">返回首页</text>
+    </view>
+    <view class="btn-share" bindtap="shareResult">
+      <text class="btn-text-alt">分享成绩</text>
+    </view>
+  </view>
+</view>

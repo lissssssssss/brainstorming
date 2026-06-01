@@ -1,0 +1,81 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 40rpx;
+  min-height: 100vh;
+}
+
+.title-section {
+  text-align: center;
+  margin-bottom: 50rpx;
+}
+
+.title {
+  font-size: 64rpx;
+  font-weight: bold;
+  color: #7cfc00;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 30rpx;
+  color: #aed581;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.desc {
+  font-size: 24rpx;
+  color: #888;
+  display: block;
+}
+
+.rules {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20rpx;
+  padding: 30rpx 40rpx;
+  width: 100%;
+  margin-bottom: 40rpx;
+}
+
+.rule-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #7cfc00;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.rule-item {
+  font-size: 26rpx;
+  color: #ccc;
+  display: block;
+  padding: 6rpx 0;
+}
+
+.high-score {
+  margin-bottom: 40rpx;
+}
+
+.hs-text {
+  font-size: 28rpx;
+  color: #ffd700;
+}
+
+.start-btn {
+  width: 400rpx;
+  height: 90rpx;
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  border-radius: 45rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.start-text {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #fff;
+}

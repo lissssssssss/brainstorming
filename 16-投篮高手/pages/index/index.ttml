@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">投篮高手</text>
+    <text class="subtitle">60秒限时投篮挑战</text>
+  </view>
+
+  <view class="info-card">
+    <text class="info-title">玩法说明</text>
+    <text class="info-item">从篮球位置向上拖动瞄准</text>
+    <text class="info-item">松手发射篮球</text>
+    <text class="info-item">连续进球获得Combo加成</text>
+    <text class="info-item">正中篮筐中心为Swish</text>
+  </view>
+
+  <view class="combo-info">
+    <text class="combo-title">连击倍数</text>
+    <view class="combo-row">
+      <text class="combo-item">4连击 = 2x</text>
+      <text class="combo-item">7连击 = 3x</text>
+      <text class="combo-item">10连击 = 5x</text>
+    </view>
+  </view>
+
+  <view class="high-score" tt:if="{{highScore > 0}}">
+    <text class="hs-text">最高分: {{highScore}}</text>
+  </view>
+
+  <view class="start-btn" bindtap="startGame">
+    <text class="start-text">开始投篮</text>
+  </view>
+</view>

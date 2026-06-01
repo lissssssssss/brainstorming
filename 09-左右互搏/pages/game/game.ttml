@@ -1,0 +1,122 @@
+<view class="game-container" bindtouchstart="onTouchStart" bindtouchend="onTouchEnd">
+  <!-- Header -->
+  <view class="header">
+    <view class="lives">
+      <text class="heart" tt:for="{{lives}}" tt:key="*this">♥</text>
+      <text class="heart-empty" tt:for="{{emptyLives}}" tt:key="*this">♡</text>
+    </view>
+    <view class="round-info">
+      <text class="round-text">第 {{round}} 轮</text>
+    </view>
+    <view class="score-display">
+      <text class="score-text">{{score}}</text>
+    </view>
+  </view>
+
+  <!-- Timer Bar -->
+  <view class="timer-bar">
+    <view class="timer-fill {{timerWarning ? 'warning' : ''}}" style="width: {{timerPercent}}%"></view>
+  </view>
+
+  <!-- Game Area -->
+  <view class="game-area">
+    <!-- Left Side -->
+    <view class="side left-side {{leftCompleted ? 'completed' : ''}} {{leftFailed ? 'failed' : ''}}">
+      <text class="side-label">左手</text>
+      <text class="instruction">{{leftTask.instruction}}</text>
+
+      <!-- Color Tap Task -->
+      <view class="task-area" tt:if="{{leftTask.type === 'color_tap'}}">
+        <view class="color-options">
+          <view
+            tt:for="{{leftTask.options}}"
+            tt:key="name"
+            class="color-btn"
+            style="background-color: {{item.value}}"
+            data-side="left"
+            data-index="{{index}}"
+            catchtap="onColorTap"
+          ></view>
+        </view>
+      </view>
+
+      <!-- Direction Swipe Task -->
+      <view class="task-area" tt:if="{{leftTask.type === 'direction_swipe'}}">
+        <text class="arrow-display">{{leftTask.displayArrow}}</text>
+        <text class="swipe-hint">滑动此区域</text>
+      </view>
+
+      <!-- Stroop Task -->
+      <view class="task-area" tt:if="{{leftTask.type === 'stroop'}}">
+        <text class="stroop-word" style="color: {{leftTask.wordDisplayColor}}">{{leftTask.word}}</text>
+        <view class="color-options">
+          <view
+            tt:for="{{leftTask.options}}"
+            tt:key="name"
+            class="color-btn"
+            style="background-color: {{item.value}}"
+            data-side="left"
+            data-index="{{index}}"
+            catchtap="onColorTap"
+          ></view>
+        </view>
+      </view>
+    </view>
+
+    <!-- Divider -->
+    <view class="divider"></view>
+
+    <!-- Right Side -->
+    <view class="side right-side {{rightCompleted ? 'completed' : ''}} {{rightFailed ? 'failed' : ''}}">
+      <text class="side-label">右手</text>
+      <text class="instruction">{{rightTask.instruction}}</text>
+
+      <!-- Color Tap Task -->
+      <view class="task-area" tt:if="{{rightTask.type === 'color_tap'}}">
+        <view class="color-options">
+          <view
+            tt:for="{{rightTask.options}}"
+            tt:key="name"
+            class="color-btn"
+            style="background-color: {{item.value}}"
+            data-side="right"
+            data-index="{{index}}"
+            catchtap="onColorTap"
+          ></view>
+        </view>
+      </view>
+
+      <!-- Direction Swipe Task -->
+      <view class="task-area" tt:if="{{rightTask.type === 'direction_swipe'}}">
+        <text class="arrow-display">{{rightTask.displayArrow}}</text>
+        <text class="swipe-hint">滑动此区域</text>
+      </view>
+
+      <!-- Stroop Task -->
+      <view class="task-area" tt:if="{{rightTask.type === 'stroop'}}">
+        <text class="stroop-word" style="color: {{rightTask.wordDisplayColor}}">{{rightTask.word}}</text>
+        <view class="color-options">
+          <view
+            tt:for="{{rightTask.options}}"
+            tt:key="name"
+            class="color-btn"
+            style="background-color: {{item.value}}"
+            data-side="right"
+            data-index="{{index}}"
+            catchtap="onColorTap"
+          ></view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- Countdown Overlay -->
+  <view class="overlay" tt:if="{{showCountdown}}">
+    <text class="countdown-text">{{countdown}}</text>
+  </view>
+
+  <!-- Feedback Overlay -->
+  <view class="feedback {{feedbackType}}" tt:if="{{showFeedback}}">
+    <text class="feedback-text">{{feedbackText}}</text>
+  </view>
+</view>

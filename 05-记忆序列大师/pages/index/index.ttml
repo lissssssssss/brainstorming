@@ -1,0 +1,57 @@
+<view class="container">
+  <view class="hero-section">
+    <view class="game-icon">🧠</view>
+    <text class="title">记忆序列大师</text>
+    <text class="subtitle">挑战你的记忆极限</text>
+  </view>
+
+  <view class="demo-board">
+    <view class="demo-row">
+      <view class="demo-block red"></view>
+      <view class="demo-block green"></view>
+    </view>
+    <view class="demo-row">
+      <view class="demo-block blue"></view>
+      <view class="demo-block yellow"></view>
+    </view>
+  </view>
+
+  <view class="info-section">
+    <text class="info-text">观察颜色闪烁顺序</text>
+    <text class="info-text">按相同顺序点击方块</text>
+    <text class="info-text">每轮增加一个新颜色</text>
+  </view>
+
+  <view class="best-score" tt:if="{{bestLevel > 0}}">
+    <text class="best-label">最佳记录</text>
+    <text class="best-value">第 {{bestLevel}} 关</text>
+  </view>
+
+  <view class="btn-start" bindtap="startGame">
+    <text class="btn-text">开始挑战</text>
+  </view>
+
+  <view class="rank-section">
+    <text class="rank-title">段位说明</text>
+    <view class="rank-item">
+      <text class="rank-icon">🐟</text>
+      <text class="rank-name">金鱼记忆 (1-4关)</text>
+    </view>
+    <view class="rank-item">
+      <text class="rank-icon">🧑</text>
+      <text class="rank-name">普通人 (5-7关)</text>
+    </view>
+    <view class="rank-item">
+      <text class="rank-icon">📷</text>
+      <text class="rank-name">照相机记忆 (8-10关)</text>
+    </view>
+    <view class="rank-item">
+      <text class="rank-icon">🏆</text>
+      <text class="rank-name">记忆大师 (11-14关)</text>
+    </view>
+    <view class="rank-item">
+      <text class="rank-icon">🧠</text>
+      <text class="rank-name">最强大脑 (15关+)</text>
+    </view>
+  </view>
+</view>

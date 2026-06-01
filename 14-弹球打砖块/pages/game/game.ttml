@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="hud">
+    <view class="hud-item">
+      <text class="hud-label">分数</text>
+      <text class="hud-value">{{score}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">关卡</text>
+      <text class="hud-value">{{level}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">生命</text>
+      <text class="hud-value">{{lives}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">砖块</text>
+      <text class="hud-value">{{bricksLeft}}</text>
+    </view>
+  </view>
+
+  <view class="canvas-wrap"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  >
+    <canvas
+      id="gameCanvas"
+      type="2d"
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"
+    ></canvas>
+  </view>
+
+  <view class="tip" tt:if="{{gameState === 'aiming'}}">
+    <text class="tip-text">拖动瞄准，松开发射</text>
+  </view>
+</view>

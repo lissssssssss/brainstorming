@@ -1,0 +1,118 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+
+.title-section {
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.title {
+  font-size: 72rpx;
+  font-weight: bold;
+  color: #e94560;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #a0a0b0;
+  display: block;
+}
+
+.brain-icon {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 60rpx;
+}
+
+.brain-left {
+  width: 120rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 60rpx 20rpx 20rpx 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-right: 10rpx;
+}
+
+.brain-right {
+  width: 120rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  border-radius: 20rpx 60rpx 60rpx 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-left: 10rpx;
+}
+
+.description {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.desc-text {
+  display: block;
+  font-size: 28rpx;
+  color: #c0c0d0;
+  line-height: 48rpx;
+}
+
+.stats {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx 50rpx;
+  margin-bottom: 40rpx;
+  text-align: center;
+}
+
+.stat-text {
+  display: block;
+  font-size: 26rpx;
+  color: #a0e0a0;
+  line-height: 44rpx;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.btn {
+  width: 400rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24rpx;
+}
+
+.btn text {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #e94560, #f5576c);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+}

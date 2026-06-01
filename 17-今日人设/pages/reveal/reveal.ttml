@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="reveal-box {{animationClass}}">
+    <view class="loading-icon">
+      <view class="spinner"></view>
+    </view>
+
+    <view class="steps">
+      <text class="step-text {{revealStep >= 1 ? 'visible' : ''}}">🔮 正在扫描你的气场...</text>
+      <text class="step-text {{revealStep >= 2 ? 'visible' : ''}}">⚡ 分析你的今日能量...</text>
+      <text class="step-text {{revealStep >= 3 ? 'visible' : ''}}">🎯 匹配最佳人设...</text>
+      <text class="step-text {{revealStep >= 4 ? 'visible' : ''}}">✨ 即将揭晓！</text>
+    </view>
+
+    <text class="nickname-display">{{nickname}}</text>
+  </view>
+</view>

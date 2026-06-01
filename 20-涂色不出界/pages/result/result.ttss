@@ -1,0 +1,124 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 60rpx 40rpx;
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.result-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 60rpx 40rpx;
+  text-align: center;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.1);
+  margin-bottom: 50rpx;
+}
+
+.emoji {
+  font-size: 80rpx;
+  display: block;
+  margin-bottom: 24rpx;
+}
+
+.grade-section {
+  margin-bottom: 40rpx;
+}
+
+.grade-label {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 8rpx;
+}
+
+.grade-value {
+  font-size: 96rpx;
+  font-weight: bold;
+}
+
+.coverage-section {
+  margin-bottom: 30rpx;
+}
+
+.coverage-label {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 12rpx;
+}
+
+.coverage-bar-container {
+  width: 100%;
+  height: 16rpx;
+  background: #e9ecef;
+  border-radius: 8rpx;
+  overflow: hidden;
+  margin-bottom: 8rpx;
+}
+
+.coverage-bar {
+  height: 100%;
+  border-radius: 8rpx;
+  transition: width 1s ease;
+}
+
+.coverage-value {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.shape-info {
+  margin-bottom: 24rpx;
+}
+
+.shape-text {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.message {
+  font-size: 28rpx;
+  color: #2D6A4F;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  width: 100%;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 32rpx;
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.retry-btn {
+  background: #2D6A4F;
+}
+
+.change-btn {
+  background: #ffffff;
+  border: 2rpx solid #2D6A4F;
+}
+
+.retry-btn .btn-text {
+  color: #ffffff;
+}
+
+.change-btn .btn-text {
+  color: #2D6A4F;
+}
+
+.btn-text {
+  font-size: 32rpx;
+  font-weight: bold;
+}

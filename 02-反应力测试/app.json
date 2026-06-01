@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/test/test",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#2C3E50",
+    "navigationBarTitleText": "反应力测试",
+    "navigationBarTextStyle": "white"
+  }
+}

@@ -1,0 +1,89 @@
+.container {
+  height: 100vh;
+  padding: 40rpx;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.tutorial-content {
+  padding: 20rpx;
+}
+
+.tutorial-title {
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #e94560;
+  display: block;
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.section {
+  margin-bottom: 50rpx;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx;
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #f5576c;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.section-text {
+  font-size: 26rpx;
+  color: #c0c0d0;
+  display: block;
+  line-height: 44rpx;
+}
+
+.task-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.task-icon {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 12rpx;
+  margin-right: 20rpx;
+}
+
+.color-tap {
+  background: linear-gradient(135deg, #ff6b6b, #feca57);
+}
+
+.swipe-dir {
+  background: linear-gradient(135deg, #48dbfb, #0abde3);
+}
+
+.stroop {
+  background: linear-gradient(135deg, #ff9ff3, #f368e0);
+}
+
+.task-desc {
+  font-size: 26rpx;
+  color: #c0c0d0;
+  flex: 1;
+}
+
+.btn-back {
+  width: 300rpx;
+  height: 80rpx;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40rpx auto;
+}
+
+.btn-back text {
+  font-size: 30rpx;
+  color: #ffffff;
+}

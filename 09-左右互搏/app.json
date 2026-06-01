@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/tutorial/tutorial",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "backgroundColorTop": "#1a1a2e",
+    "backgroundColorBottom": "#16213e",
+    "navigationBarTitleText": "左右互搏",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "navigationBarTextStyle": "white"
+  }
+}

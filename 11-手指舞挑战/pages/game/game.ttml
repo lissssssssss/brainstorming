@@ -1,0 +1,68 @@
+<view class="game-container">
+  <!-- Header -->
+  <view class="header">
+    <view class="score-area">
+      <text class="score-text">{{score}}</text>
+    </view>
+    <view class="combo-area" tt:if="{{combo > 0}}">
+      <text class="combo-num">{{combo}}</text>
+      <text class="combo-label">COMBO</text>
+    </view>
+    <view class="time-area">
+      <text class="time-text">{{timeDisplay}}</text>
+    </view>
+  </view>
+
+  <!-- Judgment Display -->
+  <view class="judgment-display" tt:if="{{showJudgment}}">
+    <text class="judgment-text" style="color: {{judgmentColor}}">{{judgmentName}}</text>
+  </view>
+
+  <!-- Game Field -->
+  <view class="game-field">
+    <!-- Lane lines -->
+    <view class="lanes">
+      <view class="lane" tt:for="{{lanes}}" tt:key="*this">
+        <view class="lane-line"></view>
+      </view>
+    </view>
+
+    <!-- Falling Notes -->
+    <view
+      tt:for="{{visibleNotes}}"
+      tt:key="id"
+      class="note lane-{{item.lane}}"
+      style="top: {{item.y}}%"
+    >
+      <text class="note-arrow">{{item.arrow}}</text>
+    </view>
+
+    <!-- Judge Line -->
+    <view class="judge-line">
+      <view class="judge-glow"></view>
+    </view>
+
+    <!-- Lane Buttons -->
+    <view class="lane-buttons">
+      <view
+        tt:for="{{laneButtons}}"
+        tt:key="direction"
+        class="lane-btn {{item.active ? 'active' : ''}}"
+        bindtouchstart="onLaneTap"
+        data-lane="{{item.index}}"
+      >
+        <text class="lane-btn-arrow">{{item.arrow}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Countdown -->
+  <view class="overlay" tt:if="{{showCountdown}}">
+    <text class="countdown-text">{{countdown}}</text>
+  </view>
+
+  <!-- Progress Bar -->
+  <view class="progress-bar">
+    <view class="progress-fill" style="width: {{progressPercent}}%"></view>
+  </view>
+</view>

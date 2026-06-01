@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="hud">
+    <view class="hud-item">
+      <text class="hud-label">剩余圈数</text>
+      <text class="hud-value">{{ringsLeft}}</text>
+    </view>
+    <view class="hud-item">
+      <text class="hud-label">得分</text>
+      <text class="hud-value score">{{score}}</text>
+    </view>
+  </view>
+
+  <view class="message-area" tt:if="{{message}}">
+    <text class="message-text">{{message}}</text>
+  </view>
+
+  <view class="canvas-wrap"
+    bindtouchstart="onTouchStart"
+    bindtouchend="onTouchEnd"
+  >
+    <canvas
+      id="gameCanvas"
+      type="2d"
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"
+    ></canvas>
+  </view>
+</view>

@@ -1,0 +1,20 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">弹球打砖块</text>
+    <text class="subtitle">经典街机游戏</text>
+    <text class="high-score" tt:if="{{highScore > 0}}">最高分: {{highScore}}</text>
+  </view>
+
+  <view class="level-list">
+    <view
+      class="level-card"
+      tt:for="{{levels}}"
+      tt:key="id"
+      data-level="{{item.id}}"
+      bindtap="startGame"
+    >
+      <text class="level-name">{{item.name}}</text>
+      <text class="level-desc">{{item.desc}}</text>
+    </view>
+  </view>
+</view>

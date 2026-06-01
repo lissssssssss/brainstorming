@@ -1,0 +1,45 @@
+<view class="container">
+  <!-- Countdown -->
+  <view class="countdown-overlay" tt:if="{{showCountdown}}">
+    <text class="countdown-number">{{countdown}}</text>
+  </view>
+
+  <!-- Game UI -->
+  <view class="game-area" tt:if="{{!showCountdown}}">
+    <!-- Status bar -->
+    <view class="status-bar">
+      <text class="round-text">第 {{round}} 轮</text>
+      <text class="mode-text">{{modeName}}</text>
+    </view>
+
+    <!-- Timer bar -->
+    <view class="timer-bar-container">
+      <view class="timer-bar" style="width: {{timeRemaining}}%; background: {{timeRemaining > 30 ? '#06D6A0' : '#E63946'}}"></view>
+    </view>
+
+    <!-- Question area -->
+    <view class="question-area">
+      <view class="option left-option {{feedbackClass === 'correct' && question.answer === 'left' ? 'highlight' : ''}} {{feedbackClass === 'wrong' && question.answer !== 'left' ? 'wrong-highlight' : ''}}" bindtap="onTapLeft">
+        <text class="option-text {{trick.leftClass}}" style="{{trick.leftStyle}}">{{question.leftDisplay}}</text>
+      </view>
+
+      <view class="vs-text">
+        <text class="vs">VS</text>
+      </view>
+
+      <view class="option right-option {{feedbackClass === 'correct' && question.answer === 'right' ? 'highlight' : ''}} {{feedbackClass === 'wrong' && question.answer !== 'right' ? 'wrong-highlight' : ''}}" bindtap="onTapRight">
+        <text class="option-text {{trick.rightClass}}" style="{{trick.rightStyle}}">{{question.rightDisplay}}</text>
+      </view>
+    </view>
+
+    <!-- Feedback -->
+    <view class="feedback {{feedbackClass}}" tt:if="{{feedback}}">
+      <text class="feedback-text">{{feedback}}</text>
+    </view>
+
+    <!-- Instruction -->
+    <view class="instruction">
+      <text class="instruction-text">点击更大的那个！</text>
+    </view>
+  </view>
+</view>

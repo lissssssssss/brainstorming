@@ -1,0 +1,47 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-title">恭喜过关!</text>
+
+    <view class="stars-section">
+      <text class="star" tt:for="{{starsArray}}" tt:key="*this">★</text>
+      <text class="star-empty" tt:for="{{emptyStars}}" tt:key="*this">☆</text>
+    </view>
+
+    <view class="score-section">
+      <text class="score-value">{{score}}</text>
+      <text class="score-label">得分</text>
+    </view>
+
+    <view class="stats-grid">
+      <view class="stat-item">
+        <text class="stat-num">{{steps}}</text>
+        <text class="stat-label">步数</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{timeDisplay}}</text>
+        <text class="stat-label">用时</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{efficiency}}%</text>
+        <text class="stat-label">效率</text>
+      </view>
+    </view>
+
+    <view class="difficulty-badge">
+      <text class="badge-text">{{diffLabel}}</text>
+    </view>
+
+    <view class="new-record" tt:if="{{isNewRecord}}">
+      <text class="record-text">新纪录!</text>
+    </view>
+
+    <view class="btn-group">
+      <view class="btn btn-primary" bindtap="playAgain">
+        <text>再来一次</text>
+      </view>
+      <view class="btn btn-secondary" bindtap="goHome">
+        <text>返回首页</text>
+      </view>
+    </view>
+  </view>
+</view>

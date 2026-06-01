@@ -1,0 +1,157 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 40rpx 80rpx;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+
+.game-icon {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+
+.title {
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #aaaacc;
+}
+
+.rules-section {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-sizing: border-box;
+  margin-bottom: 40rpx;
+}
+
+.rules-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 16rpx;
+  display: block;
+}
+
+.rule-item {
+  font-size: 26rpx;
+  color: #ccccdd;
+  line-height: 44rpx;
+  display: block;
+}
+
+.mode-section {
+  width: 100%;
+  margin-bottom: 40rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20rpx;
+  display: block;
+  text-align: center;
+}
+
+.mode-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.mode-card {
+  width: 48%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2rpx solid rgba(255, 255, 255, 0.1);
+  border-radius: 16rpx;
+  padding: 24rpx;
+  box-sizing: border-box;
+  margin-bottom: 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mode-card.active {
+  border-color: #00b894;
+  background: rgba(0, 184, 148, 0.15);
+}
+
+.mode-time {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 6rpx;
+}
+
+.mode-desc {
+  font-size: 22rpx;
+  color: #888899;
+}
+
+.rating-section {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-sizing: border-box;
+  margin-bottom: 40rpx;
+}
+
+.rating-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 16rpx;
+  display: block;
+  text-align: center;
+}
+
+.rating-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8rpx 0;
+}
+
+.rating-icon {
+  font-size: 32rpx;
+  margin-right: 16rpx;
+}
+
+.rating-text {
+  font-size: 24rpx;
+  color: #ccccdd;
+}
+
+.btn-start {
+  width: 80%;
+  height: 96rpx;
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  border-radius: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(0, 184, 148, 0.4);
+}
+
+.btn-text {
+  font-size: 34rpx;
+  color: #ffffff;
+  font-weight: bold;
+}

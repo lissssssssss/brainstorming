@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#E17055",
+    "navigationBarTitleText": "文字找茬王",
+    "navigationBarTextStyle": "white"
+  }
+}

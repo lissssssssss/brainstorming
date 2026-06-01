@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">色觉找不同</text>
+    <text class="subtitle">找出颜色不同的那个方块</text>
+  </view>
+
+  <view class="demo-grid">
+    <view class="demo-row">
+      <view class="demo-cell normal"></view>
+      <view class="demo-cell different"></view>
+      <view class="demo-cell normal"></view>
+    </view>
+    <view class="demo-row">
+      <view class="demo-cell normal"></view>
+      <view class="demo-cell normal"></view>
+      <view class="demo-cell normal"></view>
+    </view>
+  </view>
+
+  <view class="stats-section" tt:if="{{highestLevel > 0}}">
+    <text class="stats-label">历史最高关卡</text>
+    <text class="stats-value">第{{highestLevel}}关</text>
+  </view>
+
+  <view class="start-btn" bindtap="startGame">
+    <text class="start-text">开始挑战</text>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">游戏说明</text>
+    <text class="rules-item">- 在方块矩阵中找出颜色不同的一个</text>
+    <text class="rules-item">- 随关卡提升，颜色差异越来越小</text>
+    <text class="rules-item">- 网格尺寸逐渐增大</text>
+    <text class="rules-item">- 每关有时间限制</text>
+    <text class="rules-item">- 超时或点错即挑战结束</text>
+  </view>
+</view>

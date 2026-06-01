@@ -1,0 +1,32 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">像素眼测试</text>
+    <text class="subtitle">Pixel Eye Test</text>
+  </view>
+
+  <view class="eye-icon">
+    <text class="eye-emoji">👁️</text>
+    <view class="pixel-dot"></view>
+  </view>
+
+  <view class="description">
+    <text class="desc-text">两幅图片中隐藏着一个细微差异</text>
+    <text class="desc-text">考验你的火眼金睛！</text>
+  </view>
+
+  <view class="stats" tt:if="{{bestLevel > 0}}">
+    <text class="stat-text">最高分: {{highScore}}</text>
+    <text class="stat-text">最佳关卡: 第{{bestLevel}}关</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn btn-primary" bindtap="startGame">
+      <text>开始测试</text>
+    </view>
+  </view>
+
+  <view class="tips">
+    <text class="tip-text">提示：点击你发现差异的位置</text>
+    <text class="tip-text">仅允许3次错误点击</text>
+  </view>
+</view>

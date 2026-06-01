@@ -1,0 +1,49 @@
+<view class="container">
+  <!-- Status bar -->
+  <view class="status-bar">
+    <view class="status-item">
+      <text class="status-label">图形</text>
+      <text class="status-value">{{shapeName}}</text>
+    </view>
+    <view class="status-item">
+      <text class="status-label">覆盖率</text>
+      <text class="status-value coverage-text">{{coverage}}%</text>
+    </view>
+    <view class="status-item">
+      <text class="status-label">出界</text>
+      <text class="status-value oob-text">{{outOfBounds}}/{{maxOutOfBounds}}</text>
+    </view>
+  </view>
+
+  <!-- Canvas area -->
+  <view class="canvas-wrapper">
+    <canvas
+      type="2d"
+      id="paintCanvas"
+      class="paint-canvas"
+      bindtouchstart="onTouchStart"
+      bindtouchmove="onTouchMove"
+      bindtouchend="onTouchEnd"
+    ></canvas>
+    <view class="game-over-overlay" tt:if="{{isGameOver}}">
+      <text class="game-over-text">出界次数已满！</text>
+    </view>
+  </view>
+
+  <!-- Color palette -->
+  <view class="palette">
+    <view
+      class="color-btn {{selectedColor === item ? 'selected' : ''}}"
+      tt:for="{{colors}}"
+      tt:key="*this"
+      style="background: {{item}}"
+      bindtap="onSelectColor"
+      data-color="{{item}}"
+    ></view>
+  </view>
+
+  <!-- Finish button -->
+  <view class="finish-btn" bindtap="onFinish">
+    <text class="finish-text">完成涂色</text>
+  </view>
+</view>

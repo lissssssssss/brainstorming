@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "backgroundColorTop": "#0f0f1a",
+    "backgroundColorBottom": "#1a1a3e",
+    "navigationBarTitleText": "像素眼测试",
+    "navigationBarBackgroundColor": "#0f0f1a",
+    "navigationBarTextStyle": "white"
+  }
+}

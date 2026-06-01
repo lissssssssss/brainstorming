@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="wheel-section">
+    <view class="pointer">▼</view>
+    <view class="wheel" style="transform: rotate({{rotation}}deg)">
+      <view class="wheel-half truth-half">
+        <text class="wheel-text">真心话</text>
+      </view>
+      <view class="wheel-half dare-half">
+        <text class="wheel-text">大冒险</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="result-display {{showResult ? 'visible' : ''}}">
+    <text class="result-text" tt:if="{{result === 'truth'}}">🎤 真心话！</text>
+    <text class="result-text" tt:if="{{result === 'dare'}}">🎯 大冒险！</text>
+  </view>
+
+  <view class="spin-btn {{isSpinning ? 'disabled' : ''}}" bindtap="onSpin">
+    <text class="spin-text">{{isSpinning ? '旋转中...' : '开始旋转'}}</text>
+  </view>
+
+  <view class="mode-badge">
+    <text class="mode-text" tt:if="{{mode === 'easy'}}">😊 轻松模式</text>
+    <text class="mode-text" tt:if="{{mode === 'normal'}}">😏 普通模式</text>
+    <text class="mode-text" tt:if="{{mode === 'hard'}}">🔥 劲爆模式</text>
+    <text class="mode-text" tt:if="{{mode === 'couple'}}">💕 情侣模式</text>
+  </view>
+</view>

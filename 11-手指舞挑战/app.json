@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "backgroundColorTop": "#0a0a1a",
+    "backgroundColorBottom": "#1a0a2e",
+    "navigationBarTitleText": "手指舞挑战",
+    "navigationBarBackgroundColor": "#0a0a1a",
+    "navigationBarTextStyle": "white"
+  }
+}

@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-icon">{{won ? '🎉' : '⏰'}}</text>
+    <text class="result-title">{{won ? '恭喜通关!' : '时间耗尽'}}</text>
+    <text class="rating">{{rating}}</text>
+  </view>
+
+  <view class="stats">
+    <view class="stat-row">
+      <text class="stat-label">迷宫大小</text>
+      <text class="stat-value">{{size}}×{{size}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">你的步数</text>
+      <text class="stat-value">{{moves}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">最短路径</text>
+      <text class="stat-value">{{shortest}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">用时</text>
+      <text class="stat-value">{{time}}秒</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">效率</text>
+      <text class="stat-value">{{efficiency}}%</text>
+    </view>
+  </view>
+
+  <view class="buttons">
+    <view class="btn btn-primary" bindtap="retry">
+      <text class="btn-text">再来一次</text>
+    </view>
+    <view class="btn btn-secondary" bindtap="backHome">
+      <text class="btn-text">返回首页</text>
+    </view>
+  </view>
+</view>

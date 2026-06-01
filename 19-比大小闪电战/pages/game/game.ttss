@@ -1,0 +1,174 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f0f23 0%, #1a1a3e 100%);
+}
+
+.countdown-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 15, 35, 0.95);
+  z-index: 100;
+}
+
+.countdown-number {
+  font-size: 160rpx;
+  font-weight: bold;
+  color: #FFD700;
+  animation: pulse 0.8s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.game-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20rpx 30rpx;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+}
+
+.round-text {
+  font-size: 28rpx;
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.mode-text {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+}
+
+.timer-bar-container {
+  width: 100%;
+  height: 8rpx;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4rpx;
+  margin: 16rpx 0 40rpx;
+  overflow: hidden;
+}
+
+.timer-bar {
+  height: 100%;
+  border-radius: 4rpx;
+  transition: width 0.05s linear;
+}
+
+.question-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20rpx;
+  position: relative;
+}
+
+.option {
+  flex: 1;
+  height: 400rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 24rpx;
+  border: 3rpx solid rgba(255, 255, 255, 0.15);
+  transition: all 0.2s;
+}
+
+.option:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.option.highlight {
+  border-color: #06D6A0;
+  background: rgba(6, 214, 160, 0.2);
+}
+
+.option.wrong-highlight {
+  border-color: #E63946;
+  background: rgba(230, 57, 70, 0.2);
+}
+
+.option-text {
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  word-break: break-all;
+  padding: 20rpx;
+}
+
+.option-text.blink {
+  animation: blink 0.5s ease infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.vs-text {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+.vs {
+  font-size: 28rpx;
+  color: rgba(255, 215, 0, 0.8);
+  font-weight: bold;
+  background: #0f0f23;
+  padding: 12rpx 16rpx;
+  border-radius: 8rpx;
+}
+
+.feedback {
+  text-align: center;
+  padding: 20rpx;
+  margin-top: 20rpx;
+}
+
+.feedback.correct .feedback-text {
+  color: #06D6A0;
+}
+
+.feedback.wrong .feedback-text {
+  color: #E63946;
+}
+
+.feedback-text {
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.instruction {
+  text-align: center;
+  padding: 24rpx;
+}
+
+.instruction-text {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.4);
+}

@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="header">
+    <text class="title">今日人设</text>
+    <text class="subtitle">每天一个新身份，看看今天你是谁？</text>
+  </view>
+
+  <view class="input-section">
+    <view class="input-wrapper">
+      <input
+        class="nickname-input"
+        placeholder="{{placeholder}}"
+        value="{{nickname}}"
+        bindinput="onInputChange"
+        maxlength="12"
+        confirm-type="done"
+      />
+    </view>
+    <view class="random-btn" bindtap="onRandomNickname">
+      <text class="random-text">🎲 随机</text>
+    </view>
+  </view>
+
+  <view class="submit-btn {{canSubmit ? 'active' : 'disabled'}}" bindtap="onSubmit">
+    <text class="submit-text">揭晓今日人设</text>
+  </view>
+
+  <view class="tips">
+    <text class="tip-text">💡 同一昵称每天结果相同哦</text>
+  </view>
+</view>

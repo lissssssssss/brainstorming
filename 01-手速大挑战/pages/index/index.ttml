@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">手速大挑战</text>
+    <text class="subtitle">10秒内疯狂点击，看看你有多快！</text>
+  </view>
+
+  <view class="stats-section">
+    <view class="stat-item">
+      <text class="stat-label">历史最佳</text>
+      <text class="stat-value">{{bestScore}}次</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-label">最高段位</text>
+      <text class="stat-value">{{bestRank}}</text>
+    </view>
+  </view>
+
+  <view class="btn-section">
+    <view class="start-btn" bindtap="startGame">
+      <text class="btn-text">开始挑战</text>
+    </view>
+    <view class="share-btn" bindtap="shareResult">
+      <text class="share-text">分享给好友</text>
+    </view>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">游戏规则</text>
+    <text class="rules-item">1. 点击开始后有3秒倒计时</text>
+    <text class="rules-item">2. 倒计时结束后疯狂点击屏幕</text>
+    <text class="rules-item">3. 10秒内点击次数决定你的段位</text>
+    <text class="rules-item">4. 挑战更高段位，超越好友！</text>
+  </view>
+</view>

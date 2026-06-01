@@ -1,0 +1,151 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 40rpx 80rpx;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+
+.game-icon {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+
+.title {
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #aaaacc;
+}
+
+.demo-board {
+  margin: 30rpx 0;
+}
+
+.demo-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.demo-block {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 16rpx;
+  margin: 8rpx;
+}
+
+.demo-block.red {
+  background-color: #e74c3c;
+}
+
+.demo-block.green {
+  background-color: #2ecc71;
+}
+
+.demo-block.blue {
+  background-color: #3498db;
+}
+
+.demo-block.yellow {
+  background-color: #f1c40f;
+}
+
+.info-section {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx 40rpx;
+  margin-bottom: 30rpx;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.info-text {
+  display: block;
+  font-size: 28rpx;
+  color: #ccccdd;
+  line-height: 50rpx;
+  text-align: center;
+}
+
+.best-score {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+
+.best-label {
+  font-size: 28rpx;
+  color: #aaaacc;
+  margin-right: 16rpx;
+}
+
+.best-value {
+  font-size: 32rpx;
+  color: #f1c40f;
+  font-weight: bold;
+}
+
+.btn-start {
+  width: 80%;
+  height: 96rpx;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50rpx;
+  box-shadow: 0 8rpx 24rpx rgba(102, 126, 234, 0.4);
+}
+
+.btn-text {
+  font-size: 34rpx;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.rank-section {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-sizing: border-box;
+}
+
+.rank-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20rpx;
+  display: block;
+  text-align: center;
+}
+
+.rank-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12rpx 0;
+}
+
+.rank-icon {
+  font-size: 36rpx;
+  margin-right: 16rpx;
+}
+
+.rank-name {
+  font-size: 26rpx;
+  color: #ccccdd;
+}

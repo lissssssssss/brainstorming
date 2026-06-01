@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="header">
+    <text class="title">真心话大冒险</text>
+    <text class="subtitle">选择模式，开始游戏！</text>
+  </view>
+
+  <view class="modes-list">
+    <view
+      class="mode-card"
+      tt:for="{{modes}}"
+      tt:key="id"
+      bindtap="onSelectMode"
+      data-mode="{{item.id}}"
+    >
+      <view class="mode-icon-wrapper" style="background: {{item.color}}20; border-color: {{item.color}}">
+        <text class="mode-icon">{{item.icon}}</text>
+      </view>
+      <view class="mode-info">
+        <text class="mode-name" style="color: {{item.color}}">{{item.name}}</text>
+        <text class="mode-desc">{{item.desc}}</text>
+      </view>
+      <text class="mode-arrow">›</text>
+    </view>
+  </view>
+
+  <view class="footer-tips">
+    <text class="tip">💡 每局有3次跳过机会</text>
+  </view>
+</view>

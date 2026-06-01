@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/reveal/reveal",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#6B4CE6",
+    "navigationBarTitleText": "今日人设",
+    "navigationBarTextStyle": "white"
+  }
+}

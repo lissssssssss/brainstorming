@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-icon">{{resultIcon}}</text>
+    <text class="result-title">{{resultTitle}}</text>
+    <text class="score-text">答对 {{score}} 题</text>
+    <text class="record-text" tt:if="{{isNewRecord}}">🎉 新纪录!</text>
+  </view>
+
+  <view class="stats-section">
+    <view class="stat-item">
+      <text class="stat-value">{{score}}</text>
+      <text class="stat-label">正确数</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{highScore}}</text>
+      <text class="stat-label">历史最佳</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{accuracy}}%</text>
+      <text class="stat-label">正确率</text>
+    </view>
+  </view>
+
+  <view class="level-section">
+    <text class="level-title">你的成语水平</text>
+    <text class="level-desc">{{levelDesc}}</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn-retry" bindtap="retry">
+      <text class="btn-text">再来一局</text>
+    </view>
+    <view class="btn-home" bindtap="goHome">
+      <text class="btn-text-alt">返回首页</text>
+    </view>
+    <view class="btn-share" bindtap="shareResult">
+      <text class="btn-text-alt">分享成绩</text>
+    </view>
+  </view>
+</view>

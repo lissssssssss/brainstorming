@@ -1,0 +1,52 @@
+<view class="container">
+  <view class="header">
+    <text class="level-text">第 {{level}} 关</text>
+    <text class="status-text">{{statusText}}</text>
+  </view>
+
+  <view class="game-board">
+    <view class="board-row">
+      <view
+        class="color-block red {{activeColor === 'red' ? 'active' : ''}} {{gameState === 'input' ? 'clickable' : ''}}"
+        bindtap="onBlockTap"
+        data-color="red"
+      >
+        <view class="block-inner"></view>
+      </view>
+      <view
+        class="color-block green {{activeColor === 'green' ? 'active' : ''}} {{gameState === 'input' ? 'clickable' : ''}}"
+        bindtap="onBlockTap"
+        data-color="green"
+      >
+        <view class="block-inner"></view>
+      </view>
+    </view>
+    <view class="board-row">
+      <view
+        class="color-block blue {{activeColor === 'blue' ? 'active' : ''}} {{gameState === 'input' ? 'clickable' : ''}}"
+        bindtap="onBlockTap"
+        data-color="blue"
+      >
+        <view class="block-inner"></view>
+      </view>
+      <view
+        class="color-block yellow {{activeColor === 'yellow' ? 'active' : ''}} {{gameState === 'input' ? 'clickable' : ''}}"
+        bindtap="onBlockTap"
+        data-color="yellow"
+      >
+        <view class="block-inner"></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="progress-section">
+    <text class="progress-label">进度: {{inputIndex}} / {{sequenceLength}}</text>
+    <view class="progress-bar">
+      <view class="progress-fill" style="width: {{progressPercent}}%"></view>
+    </view>
+  </view>
+
+  <view class="speed-info">
+    <text class="speed-text">速度: {{speedLabel}}</text>
+  </view>
+</view>

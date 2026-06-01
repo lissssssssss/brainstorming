@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-icon">🏀</text>
+    <text class="result-title">比赛结束!</text>
+    <text class="final-score">{{score}} 分</text>
+    <text class="new-record" tt:if="{{isHighScore}}">新纪录!</text>
+  </view>
+
+  <view class="stats">
+    <view class="stat-row">
+      <text class="stat-label">投篮次数</text>
+      <text class="stat-value">{{shots}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">命中次数</text>
+      <text class="stat-value">{{scored}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">命中率</text>
+      <text class="stat-value">{{accuracy}}%</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">Swish次数</text>
+      <text class="stat-value highlight">{{swish}}</text>
+    </view>
+    <view class="stat-row">
+      <text class="stat-label">最高连击</text>
+      <text class="stat-value highlight">{{maxCombo}}</text>
+    </view>
+  </view>
+
+  <view class="buttons">
+    <view class="btn btn-primary" bindtap="retry">
+      <text class="btn-text">再来一局</text>
+    </view>
+    <view class="btn btn-secondary" bindtap="backHome">
+      <text class="btn-text">返回首页</text>
+    </view>
+  </view>
+</view>

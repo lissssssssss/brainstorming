@@ -1,0 +1,50 @@
+<view class="container">
+  <view class="hero-section">
+    <view class="game-icon">🧮</view>
+    <text class="title">数字心算王</text>
+    <text class="subtitle">60秒极限心算挑战</text>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">游戏规则</text>
+    <text class="rule-item">- 60秒内尽可能多地答对题目</text>
+    <text class="rule-item">- 答错扣除3秒时间</text>
+    <text class="rule-item">- 连续答对触发Combo加分</text>
+    <text class="rule-item">- 难度随连对数动态提升</text>
+  </view>
+
+  <view class="difficulty-section">
+    <text class="section-title">选择难度</text>
+    <view class="diff-grid">
+      <view class="diff-card {{selectedDifficulty === 1 ? 'active' : ''}}" bindtap="selectDifficulty" data-level="1">
+        <text class="diff-icon">🌱</text>
+        <text class="diff-name">入门</text>
+        <text class="diff-desc">10以内加减</text>
+      </view>
+      <view class="diff-card {{selectedDifficulty === 2 ? 'active' : ''}}" bindtap="selectDifficulty" data-level="2">
+        <text class="diff-icon">🔥</text>
+        <text class="diff-name">普通</text>
+        <text class="diff-desc">100以内加减乘</text>
+      </view>
+      <view class="diff-card {{selectedDifficulty === 3 ? 'active' : ''}}" bindtap="selectDifficulty" data-level="3">
+        <text class="diff-icon">💪</text>
+        <text class="diff-name">困难</text>
+        <text class="diff-desc">含除法和多位数</text>
+      </view>
+      <view class="diff-card {{selectedDifficulty === 4 ? 'active' : ''}}" bindtap="selectDifficulty" data-level="4">
+        <text class="diff-icon">🏆</text>
+        <text class="diff-name">地狱</text>
+        <text class="diff-desc">三位数混合运算</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="best-score" tt:if="{{highScore > 0}}">
+    <text class="best-label">最高分:</text>
+    <text class="best-value">{{highScore}}</text>
+  </view>
+
+  <view class="btn-start" bindtap="startGame">
+    <text class="btn-text">开始挑战</text>
+  </view>
+</view>

@@ -1,0 +1,33 @@
+<view class="container">
+  <view class="result-card">
+    <text class="emoji">{{gradeEmoji}}</text>
+
+    <view class="grade-section">
+      <text class="grade-label">评级</text>
+      <text class="grade-value" style="color: {{gradeColor}}">{{grade}}</text>
+    </view>
+
+    <view class="coverage-section">
+      <text class="coverage-label">覆盖率</text>
+      <view class="coverage-bar-container">
+        <view class="coverage-bar" style="width: {{coverage}}%; background: {{gradeColor}}"></view>
+      </view>
+      <text class="coverage-value">{{coverage}}%</text>
+    </view>
+
+    <view class="shape-info">
+      <text class="shape-text">图形: {{shapeName}}</text>
+    </view>
+
+    <text class="message">{{message}}</text>
+  </view>
+
+  <view class="actions">
+    <view class="action-btn retry-btn" bindtap="onRetry">
+      <text class="btn-text">再试一次</text>
+    </view>
+    <view class="action-btn change-btn" bindtap="onChangeShape">
+      <text class="btn-text">换个图形</text>
+    </view>
+  </view>
+</view>

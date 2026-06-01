@@ -1,0 +1,53 @@
+<view class="container">
+  <view class="round-info">
+    <text class="round-text">第 {{currentRound}} / 5 轮</text>
+  </view>
+
+  <!-- Waiting state -->
+  <view class="state-waiting" tt:if="{{state === 'waiting'}}">
+    <text class="target-label">目标时间</text>
+    <text class="target-time">{{targetTime}} 秒</text>
+    <text class="instruction">点击下方按钮开始计时</text>
+    <text class="instruction">然后在你觉得时间到了时再次点击</text>
+    <view class="btn-action" bindtap="startCounting">
+      <text class="btn-action-text">开始计时</text>
+    </view>
+  </view>
+
+  <!-- Counting state -->
+  <view class="state-counting" tt:if="{{state === 'counting'}}">
+    <view class="counting-circle">
+      <view class="pulse-ring"></view>
+      <text class="counting-icon">🧘</text>
+    </view>
+    <text class="counting-hint">正在计时...</text>
+    <text class="counting-target">目标: {{targetTime}} 秒</text>
+    <text class="counting-instruction">心中默数,觉得时间到了就点击</text>
+    <view class="btn-stop" bindtap="stopCounting">
+      <text class="btn-stop-text">时间到!</text>
+    </view>
+  </view>
+
+  <!-- Result of single round -->
+  <view class="state-result" tt:if="{{state === 'roundResult'}}">
+    <text class="result-label">你的估计</text>
+    <text class="result-time">{{estimatedTime}} 秒</text>
+    <text class="result-target">目标: {{targetTime}} 秒</text>
+    <text class="result-error {{errorClass}}">误差: {{errorDisplay}} 秒</text>
+    <text class="result-direction">{{errorDirection}}</text>
+
+    <view class="history-section" tt:if="{{roundResults.length > 0}}">
+      <text class="history-title">本次记录</text>
+      <view class="history-item" tt:for="{{roundResults}}" tt:key="index">
+        <text class="history-round">第{{index + 1}}轮</text>
+        <text class="history-target">目标{{item.target}}s</text>
+        <text class="history-est">估计{{item.estimated}}s</text>
+        <text class="history-err {{item.errorClass}}">误差{{item.error}}s</text>
+      </view>
+    </view>
+
+    <view class="btn-next" bindtap="nextRound">
+      <text class="btn-next-text">{{currentRound >= 5 ? '查看结果' : '下一轮'}}</text>
+    </view>
+  </view>
+</view>

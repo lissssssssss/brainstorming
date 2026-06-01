@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="title-section">
+    <text class="title">左右互搏</text>
+    <text class="subtitle">Left-Right Brain Battle</text>
+  </view>
+
+  <view class="brain-icon">
+    <view class="brain-left">左</view>
+    <view class="brain-right">右</view>
+  </view>
+
+  <view class="description">
+    <text class="desc-text">屏幕分为左右两半，每侧显示不同指令</text>
+    <text class="desc-text">你需要同时完成两侧的任务！</text>
+  </view>
+
+  <view class="stats" tt:if="{{highScore > 0}}">
+    <text class="stat-text">最高分: {{highScore}}</text>
+    <text class="stat-text">最佳轮数: {{bestRound}}</text>
+  </view>
+
+  <view class="btn-group">
+    <view class="btn btn-primary" bindtap="startGame">
+      <text>开始挑战</text>
+    </view>
+    <view class="btn btn-secondary" bindtap="goTutorial">
+      <text>游戏说明</text>
+    </view>
+  </view>
+</view>

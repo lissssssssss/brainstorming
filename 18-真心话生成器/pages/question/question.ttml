@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="type-badge" style="background: {{typeColor}}">
+    <text class="type-text">{{typeEmoji}} {{typeLabel}}</text>
+  </view>
+
+  <view class="question-card">
+    <text class="question-text">{{question}}</text>
+  </view>
+
+  <view class="actions">
+    <view class="action-btn skip-btn" bindtap="onSkip">
+      <text class="btn-text">跳过 ({{skipsRemaining}})</text>
+    </view>
+    <view class="action-btn next-btn" bindtap="onNext">
+      <text class="btn-text">下一轮</text>
+    </view>
+  </view>
+
+  <view class="back-link" bindtap="onBackToHome">
+    <text class="back-text">返回选择模式</text>
+  </view>
+</view>

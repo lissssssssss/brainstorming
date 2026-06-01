@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="hero-section">
+    <view class="game-icon">🎭</view>
+    <text class="title">Emoji猜成语</text>
+    <text class="subtitle">看Emoji,猜成语!</text>
+  </view>
+
+  <view class="demo-section">
+    <text class="demo-title">例如:</text>
+    <view class="demo-item">
+      <text class="demo-emoji">🐔✈️🐕🦘</text>
+      <text class="demo-arrow">→</text>
+      <text class="demo-answer">鸡飞狗跳</text>
+    </view>
+    <view class="demo-item">
+      <text class="demo-emoji">🦊🐅💪</text>
+      <text class="demo-arrow">→</text>
+      <text class="demo-answer">狐假虎威</text>
+    </view>
+  </view>
+
+  <view class="rules-section">
+    <text class="rules-title">游戏规则</text>
+    <text class="rule-item">- 根据Emoji组合猜出对应成语</text>
+    <text class="rule-item">- 从4个选项中选择正确答案</text>
+    <text class="rule-item">- 答错即结束游戏</text>
+    <text class="rule-item">- 每局有3次提示机会</text>
+    <text class="rule-item">- 挑战你能连续答对多少题!</text>
+  </view>
+
+  <view class="best-score" tt:if="{{highScore > 0}}">
+    <text class="best-label">最佳成绩:</text>
+    <text class="best-value">连对 {{highScore}} 题</text>
+  </view>
+
+  <view class="btn-start" bindtap="startGame">
+    <text class="btn-text">开始挑战</text>
+  </view>
+</view>

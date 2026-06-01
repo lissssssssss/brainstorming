@@ -1,0 +1,44 @@
+<view class="container">
+  <view class="rating-badge rating-{{ratingClass}}">
+    <text class="rating-name">{{rating}}</text>
+  </view>
+
+  <view class="avg-section">
+    <text class="avg-value">{{avgTime}}ms</text>
+    <text class="avg-label">平均反应时间</text>
+  </view>
+
+  <view class="rounds-section">
+    <text class="rounds-title">各轮成绩</text>
+    <view class="round-item" tt:for="{{roundTimes}}" tt:key="index">
+      <text class="round-label">第{{index + 1}}轮</text>
+      <text class="round-value {{item.excluded ? 'excluded' : ''}}">{{item.time}}ms</text>
+      <text class="round-tag" tt:if="{{item.excluded}}">去除</text>
+      <text class="round-tag best" tt:if="{{item.isBest}}">最快</text>
+    </view>
+  </view>
+
+  <view class="detail-section">
+    <view class="detail-item">
+      <text class="detail-label">最快</text>
+      <text class="detail-value">{{fastestTime}}ms</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">最慢</text>
+      <text class="detail-value">{{slowestTime}}ms</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">历史最佳</text>
+      <text class="detail-value">{{bestTime}}ms</text>
+    </view>
+  </view>
+
+  <view class="btn-section">
+    <view class="retry-btn" bindtap="retry">
+      <text class="retry-text">再测一次</text>
+    </view>
+    <view class="home-btn" bindtap="goHome">
+      <text class="home-text">返回首页</text>
+    </view>
+  </view>
+</view>

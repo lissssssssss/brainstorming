@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1a0a2e",
+    "navigationBarTitleText": "投篮高手",
+    "navigationBarTextStyle": "white"
+  }
+}

@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="tutorial-content">
+    <text class="tutorial-title">游戏说明</text>
+
+    <view class="section">
+      <text class="section-title">玩法</text>
+      <text class="section-text">屏幕分为左右两半，每侧会显示不同的任务指令。你需要用双手同时完成两侧的任务。</text>
+    </view>
+
+    <view class="section">
+      <text class="section-title">任务类型</text>
+      <view class="task-item">
+        <view class="task-icon color-tap"></view>
+        <text class="task-desc">颜色点击 - 点击指定颜色的区域</text>
+      </view>
+      <view class="task-item">
+        <view class="task-icon swipe-dir"></view>
+        <text class="task-desc">方向滑动 - 向指定方向滑动</text>
+      </view>
+      <view class="task-item">
+        <view class="task-icon stroop"></view>
+        <text class="task-desc">Stroop效应 - 点击文字的颜色而非内容</text>
+      </view>
+    </view>
+
+    <view class="section">
+      <text class="section-title">规则</text>
+      <text class="section-text">• 共3条生命，答错扣1条</text>
+      <text class="section-text">• 每轮时间限制逐渐减少</text>
+      <text class="section-text">• 坚持更多轮获得更高分</text>
+    </view>
+
+    <view class="btn-back" bindtap="goBack">
+      <text>返回</text>
+    </view>
+  </view>
+</view>

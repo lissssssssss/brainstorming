@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/result/result"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#2d5016",
+    "navigationBarTitleText": "套圈达人",
+    "navigationBarTextStyle": "white"
+  }
+}
